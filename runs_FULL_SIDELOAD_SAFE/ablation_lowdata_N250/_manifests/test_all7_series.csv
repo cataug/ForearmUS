@@ -1,0 +1,15 @@
+image_id,file_name,path,width,height,n_anns,series_id,frame_idx,pseudo_person
+677,../../root/.local/share/label-studio/media/upload/2/87fdf849-frame_15300.jpg,/home/tahiti/uzi/coco_data/images/87fdf849-frame_15300.jpg,800,600,6,series_131,15300,person_131
+781,../../root/.local/share/label-studio/media/upload/2/14852f79-frame_33600.jpg,/home/tahiti/uzi/coco_data/images/14852f79-frame_33600.jpg,800,600,6,series_235,33600,person_235
+718,../../root/.local/share/label-studio/media/upload/2/61475275-frame_19400.jpg,/home/tahiti/uzi/coco_data/images/61475275-frame_19400.jpg,800,600,6,series_172,19400,person_172
+669,../../root/.local/share/label-studio/media/upload/2/a2499029-frame_14500.jpg,/home/tahiti/uzi/coco_data/images/a2499029-frame_14500.jpg,800,600,6,series_123,14500,person_123
+967,../../root/.local/share/label-studio/media/upload/2/0ca47e73-image_0541.png,/home/tahiti/uzi/coco_data/images/0ca47e73-image_0541.png,800,600,5,series_259,541,person_259
+948,../../root/.local/share/label-studio/media/upload/2/18325e63-image_0522.png,/home/tahiti/uzi/coco_data/images/18325e63-image_0522.png,800,600,4,series_259,522,person_259
+953,../../root/.local/share/label-studio/media/upload/2/24de5726-image_0527.png,/home/tahiti/uzi/coco_data/images/24de5726-image_0527.png,800,600,4,series_259,527,person_259
+946,../../root/.local/share/label-studio/media/upload/2/40384051-image_0520.png,/home/tahiti/uzi/coco_data/images/40384051-image_0520.png,800,600,4,series_259,520,person_259
+893,../../root/.local/share/label-studio/media/upload/2/86ed6bd8-frame_10700.jpg,/home/tahiti/uzi/coco_data/images/86ed6bd8-frame_10700.jpg,1024,768,8,series_092,10700,person_092
+756,../../root/.local/share/label-studio/media/upload/2/c49af53c-frame_26000.jpg,/home/tahiti/uzi/coco_data/images/c49af53c-frame_26000.jpg,800,600,6,series_210,26000,person_210
+751,../../root/.local/share/label-studio/media/upload/2/83c8eaed-frame_25300.jpg,/home/tahiti/uzi/coco_data/images/83c8eaed-frame_25300.jpg,800,600,6,series_205,25300,person_205
+845,../../root/.local/share/label-studio/media/upload/2/c02c8a4a-frame_6000.jpg,/home/tahiti/uzi/coco_data/images/c02c8a4a-frame_6000.jpg,1024,768,4,series_045,6000,person_045
+806,../../root/.local/share/label-studio/media/upload/2/a0920cdd-frame_500.jpg,/home/tahiti/uzi/coco_data/images/a0920cdd-frame_500.jpg,1024,768,3,series_006,500,person_006
+859,../../root/.local/share/label-studio/media/upload/2/1e56e21b-frame_7400.jpg,/home/tahiti/uzi/coco_data/images/1e56e21b-frame_7400.jpg,1024,768,7,series_059,7400,person_059

@@ -1,0 +1,13 @@
+image_id,file_name,path,width,height,n_anns,series_id,frame_idx,pseudo_person
+836,../../root/.local/share/label-studio/media/upload/2/0d344a04-frame_3700.jpg,/home/tahiti/uzi/coco_data/images/0d344a04-frame_3700.jpg,1024,768,5,series_036,3700,person_036
+844,../../root/.local/share/label-studio/media/upload/2/a189c66d-frame_5900.jpg,/home/tahiti/uzi/coco_data/images/a189c66d-frame_5900.jpg,1024,768,4,series_044,5900,person_044
+780,../../root/.local/share/label-studio/media/upload/2/c707e503-frame_33400.jpg,/home/tahiti/uzi/coco_data/images/c707e503-frame_33400.jpg,800,600,6,series_234,33400,person_234
+924,../../root/.local/share/label-studio/media/upload/2/7404b37b-frame_14800.jpg,/home/tahiti/uzi/coco_data/images/7404b37b-frame_14800.jpg,1024,768,5,series_126,14800,person_126
+672,../../root/.local/share/label-studio/media/upload/2/a2601f08-frame_14800.jpg,/home/tahiti/uzi/coco_data/images/a2601f08-frame_14800.jpg,800,600,6,series_126,14800,person_126
+753,../../root/.local/share/label-studio/media/upload/2/731a9c2b-frame_25500.jpg,/home/tahiti/uzi/coco_data/images/731a9c2b-frame_25500.jpg,800,600,6,series_207,25500,person_207
+870,../../root/.local/share/label-studio/media/upload/2/c7b753ac-frame_8500.jpg,/home/tahiti/uzi/coco_data/images/c7b753ac-frame_8500.jpg,1024,768,7,series_070,8500,person_070
+824,../../root/.local/share/label-studio/media/upload/2/c2589fd9-frame_2300.jpg,/home/tahiti/uzi/coco_data/images/c2589fd9-frame_2300.jpg,1024,768,4,series_024,2300,person_024
+754,../../root/.local/share/label-studio/media/upload/2/0dfd4307-frame_25600.jpg,/home/tahiti/uzi/coco_data/images/0dfd4307-frame_25600.jpg,800,600,6,series_208,25600,person_208
+847,../../root/.local/share/label-studio/media/upload/2/78fef568-frame_6200.jpg,/home/tahiti/uzi/coco_data/images/78fef568-frame_6200.jpg,1024,768,6,series_047,6200,person_047
+803,../../root/.local/share/label-studio/media/upload/2/aaf57c70-frame_200.jpg,/home/tahiti/uzi/coco_data/images/aaf57c70-frame_200.jpg,1024,768,4,series_002,200,person_002
+862,../../root/.local/share/label-studio/media/upload/2/253a2f68-frame_7700.jpg,/home/tahiti/uzi/coco_data/images/253a2f68-frame_7700.jpg,1024,768,7,series_062,7700,person_062
