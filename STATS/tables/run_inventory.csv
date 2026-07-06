@@ -1,0 +1,9 @@
+run_root,test_metrics_files,summary_files,history_files,job_status_files
+/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE,134,32,114,1
+/home/tahiti/uzi/runs_SMOKE_ALL_core,11,2,10,0
+/home/tahiti/uzi/runs_SMOKE_ALL_core_fixed,12,2,10,0
+/home/tahiti/uzi/runs_SMOKE_ALL_yolo,0,0,0,0
+/home/tahiti/uzi/runs_SMOKE_YOLO_SAFE,0,0,0,0
+/home/tahiti/uzi/runs_seg_smoke,1,2,0,0
+/home/tahiti/uzi/runs_seg_smoke_cpu,1,2,0,0
+/home/tahiti/uzi/runs_seg_smoke_repaired,2,2,1,0

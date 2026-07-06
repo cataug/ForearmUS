@@ -1,0 +1,155 @@
+================================================================================
+UZI BENCHMARK
+time: 2026-06-17 22:09:45
+torch: 2.6.0+cu124
+cuda: True
+gpu: NVIDIA A100-PCIE-40GB
+work: /home/tahiti/uzi
+images: /home/tahiti/uzi/coco_data/images
+coco: /home/tahiti/uzi/coco_data/result.json
+out: /home/tahiti/uzi/runs_SMOKE_ALL_core
+================================================================================
+COCO images: 1122
+Resolved records: 1122
+Annotations: 6464
+Missing images: 0
+Classes: ['Жир', 'Кожа', 'Кость', 'Мышца', 'Мышца 2', 'Мышца 3', 'Мышца 4']
+Split: series
+Train/Val/Test: 13 13 4
+Models: ['tinyunet', 'tinyunet_big', 'unet_resnet34', 'segformer_b0', 'segformer_b1', 'dinov2_small', 'dinov2_base', 'clipseg_zero', 'adv_tinyunet', 'temporal_tinyunet', 'mask_refiner', 'bbox_oracle']
+
+================================================================================
+RUN: tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/tinyunet__labels-all7__split-series__size-256__seed-42
+================================================================================
+[tinyunet] epoch 1/1 loss=1.6222 val_dice=0.2137 time=00:00:02
+
+================================================================================
+RUN: tinyunet_big
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/tinyunet_big__labels-all7__split-series__size-256__seed-42
+================================================================================
+[tinyunet_big] epoch 1/1 loss=1.5542 val_dice=0.2270 time=00:00:00
+
+================================================================================
+RUN: unet_resnet34
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/unet_resnet34__labels-all7__split-series__size-256__seed-42
+================================================================================
+[unet_resnet34] epoch 1/1 loss=1.6894 val_dice=0.3169 time=00:00:01
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at /home/tahiti/uzi/models/hf/segformer_b0 and are newly initialized because the shapes did not match:
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([7]) in the model instantiated
+- decode_head.classifier.weight: found shape torch.Size([150, 256, 1, 1]) in the checkpoint and torch.Size([7, 256, 1, 1]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+================================================================================
+RUN: segformer_b0
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/segformer_b0__labels-all7__split-series__size-256__seed-42
+================================================================================
+[segformer_b0] epoch 1/1 loss=1.5796 val_dice=0.3673 time=00:00:01
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at /home/tahiti/uzi/models/hf/segformer_b1 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 256, 1, 1]) in the checkpoint and torch.Size([7, 256, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([7]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+================================================================================
+RUN: segformer_b1
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/segformer_b1__labels-all7__split-series__size-256__seed-42
+================================================================================
+[segformer_b1] epoch 1/1 loss=1.5283 val_dice=0.3936 time=00:00:01
+
+================================================================================
+RUN: dinov2_small
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/dinov2_small__labels-all7__split-series__size-256__seed-42
+================================================================================
+[dinov2_small] epoch 1/1 loss=1.4621 val_dice=0.2656 time=00:00:00
+
+================================================================================
+RUN: dinov2_base
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/dinov2_base__labels-all7__split-series__size-256__seed-42
+================================================================================
+[dinov2_base] epoch 1/1 loss=1.5209 val_dice=0.1700 time=00:00:01
+Traceback (most recent call last):
+  File "/home/tahiti/uzi/run_uzi_experiments.py", line 1598, in main
+    metrics = eval_clipseg_zero(test_ds, meta, args, run_dir)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/uzi/run_uzi_experiments.py", line 1252, in eval_clipseg_zero
+    out = model(**inputs)
+          ^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/transformers/models/clipseg/modeling_clipseg.py", line 1436, in forward
+    vision_outputs = self.clip.vision_model(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/transformers/models/clipseg/modeling_clipseg.py", line 870, in forward
+    hidden_states = self.embeddings(pixel_values, interpolate_pos_encoding=interpolate_pos_encoding)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/transformers/models/clipseg/modeling_clipseg.py", line 211, in forward
+    raise ValueError(
+ValueError: Input image size (352*352) doesn't match model (224*224).
+
+================================================================================
+RUN: clipseg_zero
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/clipseg_zero__labels-all7__split-series__size-256__seed-42
+================================================================================
+FAILED: clipseg_zero
+
+================================================================================
+RUN: adv_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/adv_tinyunet__labels-all7__split-series__size-256__seed-42
+================================================================================
+[adv_tinyunet] epoch 1/1 G=1.5759 D=1.3538 val_dice=0.0307
+
+================================================================================
+RUN: temporal_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/temporal_tinyunet__labels-all7__split-series__size-256__seed-42
+================================================================================
+[temporal_tinyunet] epoch 1/1 loss=3.3751 val_dice=0.0105
+
+================================================================================
+RUN: mask_refiner
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/mask_refiner__labels-all7__split-series__size-256__seed-42
+================================================================================
+[mask_refiner] epoch 1/1 loss=1.6498 val_dice=0.2863 time=00:00:00
+
+================================================================================
+RUN: bbox_oracle
+RUN_DIR: /home/tahiti/uzi/runs_SMOKE_ALL_core/bbox_oracle__labels-all7__split-series__size-256__seed-42
+================================================================================
+
+================================================================================
+DONE
+Summary: /home/tahiti/uzi/runs_SMOKE_ALL_core/summary_smoke_all7_series_seed42.csv
+                model  status  ...   iou_Мышца 3   iou_Мышца 4
+0            tinyunet      ok  ...  5.895955e-11  7.644296e-12
+1        tinyunet_big      ok  ...  7.629395e-12  1.270778e-11
+2       unet_resnet34      ok  ...  1.102604e-08  5.000001e-01
+3        segformer_b0      ok  ...  8.946819e-10  2.295615e-10
+4        segformer_b1      ok  ...  4.722783e-11  1.000000e+00
+5        dinov2_small      ok  ...  2.285714e-08  1.541331e-11
+6         dinov2_base      ok  ...  2.050996e-11  5.000001e-01
+7        clipseg_zero  failed  ...           NaN           NaN
+8        adv_tinyunet      ok  ...  7.494081e-10  1.400991e-10
+9   temporal_tinyunet      ok  ...  7.629395e-12  1.494177e-10
+10       mask_refiner      ok  ...  4.853551e-11  1.000000e+00
+11        bbox_oracle      ok  ...  1.000000e+00  1.000000e+00
+
+[12 rows x 26 columns]
+================================================================================

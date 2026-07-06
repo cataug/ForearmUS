@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-07-06 08:45:05",
+  "metrics_rows": 25,
+  "history_rows": 25,
+  "partial_metric_rows": 24,
+  "wow_report": "/home/tahiti/uzi/STATS/YOLO/YOLO_WOW_METRICS_REPORT.pdf",
+  "qualitative_report": "/home/tahiti/uzi/STATS/YOLO/YOLO_QUALITATIVE_ATLAS.pdf",
+  "plots_dir": "/home/tahiti/uzi/STATS/YOLO/plots_wow",
+  "qualitative_dir": "/home/tahiti/uzi/STATS/YOLO/qualitative"
+}

@@ -1,0 +1,4 @@
+column,normalized,objective_type,non_null_values
+train_loss,trainloss,Segmentation objective,200
+loss_g,lossg,Generator objective,25
+loss_d,lossd,Discriminator objective,25

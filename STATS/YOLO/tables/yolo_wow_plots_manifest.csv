@@ -1,0 +1,14 @@
+figure,png,pdf,created_at
+00_yolo_cover,/home/tahiti/uzi/STATS/YOLO/plots_wow/00_yolo_cover.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/00_yolo_cover.pdf,2026-07-06 08:44:11
+01_mask_map5095_leaderboard,/home/tahiti/uzi/STATS/YOLO/plots_wow/01_mask_map5095_leaderboard.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/01_mask_map5095_leaderboard.pdf,2026-07-06 08:44:14
+02_box_mask_map50,/home/tahiti/uzi/STATS/YOLO/plots_wow/02_box_mask_map50.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/02_box_mask_map50.pdf,2026-07-06 08:44:18
+03_mask_precision_recall,/home/tahiti/uzi/STATS/YOLO/plots_wow/03_mask_precision_recall.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/03_mask_precision_recall.pdf,2026-07-06 08:44:47
+04_protocol_heatmap,/home/tahiti/uzi/STATS/YOLO/plots_wow/04_protocol_heatmap.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/04_protocol_heatmap.pdf,2026-07-06 08:44:52
+05_curve_all7_pseudo_person,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_all7_pseudo_person.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_all7_pseudo_person.pdf,2026-07-06 08:44:54
+05_curve_all7_series,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_all7_series.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_all7_series.pdf,2026-07-06 08:44:55
+05_curve_muscle_union_pseudo_person,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscle_union_pseudo_person.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscle_union_pseudo_person.pdf,2026-07-06 08:44:57
+05_curve_muscle_union_series,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscle_union_series.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscle_union_series.pdf,2026-07-06 08:44:59
+05_curve_muscles4_pseudo_person,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscles4_pseudo_person.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscles4_pseudo_person.pdf,2026-07-06 08:45:00
+05_curve_muscles4_series,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscles4_series.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/05_curve_muscles4_series.pdf,2026-07-06 08:45:02
+06_segmentation_loss_curves,/home/tahiti/uzi/STATS/YOLO/plots_wow/06_segmentation_loss_curves.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/06_segmentation_loss_curves.pdf,2026-07-06 08:45:03
+07_yolo_status_audit,/home/tahiti/uzi/STATS/YOLO/plots_wow/07_yolo_status_audit.png,/home/tahiti/uzi/STATS/YOLO/plots_wow/07_yolo_status_audit.pdf,2026-07-06 08:45:04

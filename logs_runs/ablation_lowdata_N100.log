@@ -1,0 +1,164 @@
+================================================================================
+UZI BENCHMARK
+time: 2026-06-27 17:27:33
+torch: 2.6.0+cu124
+cuda: True
+gpu: NVIDIA A100-PCIE-40GB
+work: /home/tahiti/uzi
+images: /home/tahiti/uzi/coco_data/images
+coco: /home/tahiti/uzi/coco_data/result.json
+out: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100
+================================================================================
+COCO images: 1122
+Resolved records: 1122
+Annotations: 6464
+Missing images: 0
+Classes: ['Жир', 'Кожа', 'Кость', 'Мышца', 'Мышца 2', 'Мышца 3', 'Мышца 4']
+Split: series
+Train/Val/Test: 52 42 6
+Models: ['tinyunet', 'segformer_b0', 'dinov2_small', 'adv_tinyunet', 'temporal_tinyunet', 'mask_refiner', 'bbox_oracle']
+
+================================================================================
+RUN: tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/tinyunet__labels-all7__split-series__size-512__seed-42
+================================================================================
+[tinyunet] epoch 1/15 loss=1.5642 val_dice=0.1260 time=00:00:08
+[tinyunet] epoch 2/15 loss=1.4853 val_dice=0.1262 time=00:00:05
+[tinyunet] epoch 3/15 loss=1.4428 val_dice=0.1550 time=00:00:06
+[tinyunet] epoch 4/15 loss=1.4078 val_dice=0.1410 time=00:00:05
+[tinyunet] epoch 5/15 loss=1.3746 val_dice=0.1713 time=00:00:06
+[tinyunet] epoch 6/15 loss=1.3437 val_dice=0.1958 time=00:00:06
+[tinyunet] epoch 7/15 loss=1.3112 val_dice=0.2102 time=00:00:07
+[tinyunet] epoch 8/15 loss=1.2798 val_dice=0.3429 time=00:00:06
+[tinyunet] epoch 9/15 loss=1.2463 val_dice=0.4819 time=00:00:06
+[tinyunet] epoch 10/15 loss=1.2166 val_dice=0.5203 time=00:00:06
+[tinyunet] epoch 11/15 loss=1.1899 val_dice=0.8178 time=00:00:06
+[tinyunet] epoch 12/15 loss=1.1663 val_dice=0.8193 time=00:00:05
+[tinyunet] epoch 13/15 loss=1.1409 val_dice=0.8302 time=00:00:05
+[tinyunet] epoch 14/15 loss=1.1189 val_dice=0.8342 time=00:00:06
+[tinyunet] epoch 15/15 loss=1.0957 val_dice=0.8285 time=00:00:05
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at /home/tahiti/uzi/models/hf/segformer_b0 and are newly initialized because the shapes did not match:
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([7]) in the model instantiated
+- decode_head.classifier.weight: found shape torch.Size([150, 256, 1, 1]) in the checkpoint and torch.Size([7, 256, 1, 1]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+================================================================================
+RUN: segformer_b0
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/segformer_b0__labels-all7__split-series__size-512__seed-42
+================================================================================
+[segformer_b0] epoch 1/15 loss=1.4611 val_dice=0.7327 time=00:00:06
+[segformer_b0] epoch 2/15 loss=1.2462 val_dice=0.7491 time=00:00:06
+[segformer_b0] epoch 3/15 loss=1.1161 val_dice=0.8498 time=00:00:07
+[segformer_b0] epoch 4/15 loss=1.0216 val_dice=0.8582 time=00:00:06
+[segformer_b0] epoch 5/15 loss=0.9505 val_dice=0.8681 time=00:00:07
+[segformer_b0] epoch 6/15 loss=0.8962 val_dice=0.8731 time=00:00:07
+[segformer_b0] epoch 7/15 loss=0.8625 val_dice=0.8849 time=00:00:07
+[segformer_b0] epoch 8/15 loss=0.8294 val_dice=0.8851 time=00:00:06
+[segformer_b0] epoch 9/15 loss=0.7976 val_dice=0.8832 time=00:00:05
+[segformer_b0] epoch 10/15 loss=0.7854 val_dice=0.8898 time=00:00:06
+[segformer_b0] epoch 11/15 loss=0.7646 val_dice=0.8877 time=00:00:06
+[segformer_b0] epoch 12/15 loss=0.7518 val_dice=0.8915 time=00:00:07
+[segformer_b0] epoch 13/15 loss=0.7324 val_dice=0.8910 time=00:00:07
+[segformer_b0] epoch 14/15 loss=0.7249 val_dice=0.8916 time=00:00:07
+[segformer_b0] epoch 15/15 loss=0.7143 val_dice=0.8946 time=00:00:07
+
+================================================================================
+RUN: dinov2_small
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/dinov2_small__labels-all7__split-series__size-512__seed-42
+================================================================================
+[dinov2_small] epoch 1/15 loss=1.3939 val_dice=0.4948 time=00:00:06
+[dinov2_small] epoch 2/15 loss=1.1635 val_dice=0.8328 time=00:00:06
+[dinov2_small] epoch 3/15 loss=1.0383 val_dice=0.8648 time=00:00:06
+[dinov2_small] epoch 4/15 loss=0.9595 val_dice=0.8658 time=00:00:05
+[dinov2_small] epoch 5/15 loss=0.8956 val_dice=0.8743 time=00:00:06
+[dinov2_small] epoch 6/15 loss=0.8516 val_dice=0.8826 time=00:00:06
+[dinov2_small] epoch 7/15 loss=0.8229 val_dice=0.8820 time=00:00:06
+[dinov2_small] epoch 8/15 loss=0.7985 val_dice=0.8839 time=00:00:06
+[dinov2_small] epoch 9/15 loss=0.7785 val_dice=0.8881 time=00:00:05
+[dinov2_small] epoch 10/15 loss=0.7630 val_dice=0.8882 time=00:00:05
+[dinov2_small] epoch 11/15 loss=0.7503 val_dice=0.8865 time=00:00:06
+[dinov2_small] epoch 12/15 loss=0.7357 val_dice=0.8828 time=00:00:07
+[dinov2_small] epoch 13/15 loss=0.7265 val_dice=0.8876 time=00:00:06
+[dinov2_small] epoch 14/15 loss=0.7182 val_dice=0.8855 time=00:00:07
+[dinov2_small] epoch 15/15 loss=0.7121 val_dice=0.8852 time=00:00:06
+
+================================================================================
+RUN: adv_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/adv_tinyunet__labels-all7__split-series__size-512__seed-42
+================================================================================
+[adv_tinyunet] epoch 1/15 G=1.5071 D=1.2192 val_dice=0.1431
+[adv_tinyunet] epoch 2/15 G=1.4373 D=0.7745 val_dice=0.2527
+[adv_tinyunet] epoch 3/15 G=1.4002 D=0.4081 val_dice=0.5074
+[adv_tinyunet] epoch 4/15 G=1.3702 D=0.2209 val_dice=0.6445
+[adv_tinyunet] epoch 5/15 G=1.3436 D=0.1421 val_dice=0.6792
+[adv_tinyunet] epoch 6/15 G=1.3251 D=0.1018 val_dice=0.8189
+[adv_tinyunet] epoch 7/15 G=1.2945 D=0.0795 val_dice=0.8291
+[adv_tinyunet] epoch 8/15 G=1.2767 D=0.0627 val_dice=0.8165
+[adv_tinyunet] epoch 9/15 G=1.2558 D=0.0519 val_dice=0.8365
+[adv_tinyunet] epoch 10/15 G=1.2262 D=0.0402 val_dice=0.8186
+[adv_tinyunet] epoch 11/15 G=1.2101 D=0.0379 val_dice=0.8472
+[adv_tinyunet] epoch 12/15 G=1.1937 D=0.0314 val_dice=0.8157
+[adv_tinyunet] epoch 13/15 G=1.1746 D=0.0280 val_dice=0.8331
+[adv_tinyunet] epoch 14/15 G=1.1540 D=0.0273 val_dice=0.8410
+[adv_tinyunet] epoch 15/15 G=1.1358 D=0.0214 val_dice=0.8173
+
+================================================================================
+RUN: temporal_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/temporal_tinyunet__labels-all7__split-series__size-512__seed-42
+================================================================================
+[temporal_tinyunet] epoch 1/15 loss=3.2037 val_dice=0.1215
+[temporal_tinyunet] epoch 2/15 loss=3.0705 val_dice=0.1324
+[temporal_tinyunet] epoch 3/15 loss=2.9928 val_dice=0.1400
+[temporal_tinyunet] epoch 4/15 loss=2.9389 val_dice=0.1490
+[temporal_tinyunet] epoch 5/15 loss=2.8943 val_dice=0.1426
+[temporal_tinyunet] epoch 6/15 loss=2.8536 val_dice=0.1757
+[temporal_tinyunet] epoch 7/15 loss=2.8128 val_dice=0.1717
+[temporal_tinyunet] epoch 8/15 loss=2.7768 val_dice=0.1731
+[temporal_tinyunet] epoch 9/15 loss=2.7460 val_dice=0.1969
+[temporal_tinyunet] epoch 10/15 loss=2.7121 val_dice=0.1995
+[temporal_tinyunet] epoch 11/15 loss=2.6880 val_dice=0.2338
+[temporal_tinyunet] epoch 12/15 loss=2.6535 val_dice=0.1953
+[temporal_tinyunet] epoch 13/15 loss=2.6171 val_dice=0.3447
+[temporal_tinyunet] epoch 14/15 loss=2.5882 val_dice=0.3183
+[temporal_tinyunet] epoch 15/15 loss=2.5662 val_dice=0.1836
+
+================================================================================
+RUN: mask_refiner
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/mask_refiner__labels-all7__split-series__size-512__seed-42
+================================================================================
+[mask_refiner] epoch 1/15 loss=1.5039 val_dice=0.3095 time=00:00:06
+[mask_refiner] epoch 2/15 loss=1.3888 val_dice=0.5336 time=00:00:06
+[mask_refiner] epoch 3/15 loss=1.3394 val_dice=0.5550 time=00:00:06
+[mask_refiner] epoch 4/15 loss=1.2999 val_dice=0.5538 time=00:00:06
+[mask_refiner] epoch 5/15 loss=1.2693 val_dice=0.5554 time=00:00:06
+[mask_refiner] epoch 6/15 loss=1.2364 val_dice=0.7691 time=00:00:07
+[mask_refiner] epoch 7/15 loss=1.2049 val_dice=0.8308 time=00:00:07
+[mask_refiner] epoch 8/15 loss=1.1758 val_dice=0.8454 time=00:00:07
+[mask_refiner] epoch 9/15 loss=1.1478 val_dice=0.8444 time=00:00:07
+[mask_refiner] epoch 10/15 loss=1.1170 val_dice=0.8461 time=00:00:06
+[mask_refiner] epoch 11/15 loss=1.0940 val_dice=0.9818 time=00:00:06
+[mask_refiner] epoch 12/15 loss=1.0703 val_dice=0.9690 time=00:00:05
+[mask_refiner] epoch 13/15 loss=1.0480 val_dice=0.9899 time=00:00:06
+[mask_refiner] epoch 14/15 loss=1.0214 val_dice=0.9902 time=00:00:07
+[mask_refiner] epoch 15/15 loss=0.9943 val_dice=0.9915 time=00:00:06
+
+================================================================================
+RUN: bbox_oracle
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/bbox_oracle__labels-all7__split-series__size-512__seed-42
+================================================================================
+
+================================================================================
+DONE
+Summary: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_lowdata_N100/summary_smoke_all7_series_seed42.csv
+               model status error  ... iou_Мышца 2   iou_Мышца 3   iou_Мышца 4
+0           tinyunet     ok        ...         1.0  1.000000e+00  1.000000e+00
+1       segformer_b0     ok        ...         1.0  1.000000e+00  1.000000e+00
+2       dinov2_small     ok        ...         1.0  1.000000e+00  1.000000e+00
+3       adv_tinyunet     ok        ...         1.0  1.000000e+00  1.000000e+00
+4  temporal_tinyunet     ok        ...         1.0  9.583055e-10  3.576062e-09
+5       mask_refiner     ok        ...         1.0  1.000000e+00  1.000000e+00
+6        bbox_oracle     ok        ...         1.0  1.000000e+00  1.000000e+00
+
+[7 rows x 26 columns]
+================================================================================
+END JOB: ablation_lowdata_N100 status=0 time=2026-06-27 17:37:40

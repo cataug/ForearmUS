@@ -1,0 +1,20 @@
+plot,png,pdf,created_at
+01_status_overview,/home/tahiti/uzi/STATS/plots/01_status_overview.png,/home/tahiti/uzi/STATS/plots/01_status_overview.pdf,2026-07-06 07:55:41
+02_leaderboard_all7_series_all_models,/home/tahiti/uzi/STATS/plots/02_leaderboard_all7_series_all_models.png,/home/tahiti/uzi/STATS/plots/02_leaderboard_all7_series_all_models.pdf,2026-07-06 07:55:41
+03_leaderboard_all7_series_paper_safe,/home/tahiti/uzi/STATS/plots/03_leaderboard_all7_series_paper_safe.png,/home/tahiti/uzi/STATS/plots/03_leaderboard_all7_series_paper_safe.pdf,2026-07-06 07:55:42
+04_model_condition_heatmap,/home/tahiti/uzi/STATS/plots/04_model_condition_heatmap.png,/home/tahiti/uzi/STATS/plots/04_model_condition_heatmap.pdf,2026-07-06 07:55:44
+05_split_generalization_gap,/home/tahiti/uzi/STATS/plots/05_split_generalization_gap.png,/home/tahiti/uzi/STATS/plots/05_split_generalization_gap.pdf,2026-07-06 07:55:45
+06_label_mode_comparison,/home/tahiti/uzi/STATS/plots/06_label_mode_comparison.png,/home/tahiti/uzi/STATS/plots/06_label_mode_comparison.pdf,2026-07-06 07:55:46
+07_classwise_heatmap,/home/tahiti/uzi/STATS/plots/07_classwise_heatmap.png,/home/tahiti/uzi/STATS/plots/07_classwise_heatmap.pdf,2026-07-06 07:55:48
+08_learning_all7_series_main,/home/tahiti/uzi/STATS/plots/08_learning_all7_series_main.png,/home/tahiti/uzi/STATS/plots/08_learning_all7_series_main.pdf,2026-07-06 07:55:49
+09_loss_all7_series_main,/home/tahiti/uzi/STATS/plots/09_loss_all7_series_main.png,/home/tahiti/uzi/STATS/plots/09_loss_all7_series_main.pdf,2026-07-06 07:55:49
+08_learning_all7_pseudoperson_main,/home/tahiti/uzi/STATS/plots/08_learning_all7_pseudoperson_main.png,/home/tahiti/uzi/STATS/plots/08_learning_all7_pseudoperson_main.pdf,2026-07-06 07:55:50
+09_loss_all7_pseudoperson_main,/home/tahiti/uzi/STATS/plots/09_loss_all7_pseudoperson_main.png,/home/tahiti/uzi/STATS/plots/09_loss_all7_pseudoperson_main.pdf,2026-07-06 07:55:50
+08_learning_muscles4_series_main,/home/tahiti/uzi/STATS/plots/08_learning_muscles4_series_main.png,/home/tahiti/uzi/STATS/plots/08_learning_muscles4_series_main.pdf,2026-07-06 07:55:51
+09_loss_muscles4_series_main,/home/tahiti/uzi/STATS/plots/09_loss_muscles4_series_main.png,/home/tahiti/uzi/STATS/plots/09_loss_muscles4_series_main.pdf,2026-07-06 07:55:51
+08_learning_muscles4_pseudoperson_main,/home/tahiti/uzi/STATS/plots/08_learning_muscles4_pseudoperson_main.png,/home/tahiti/uzi/STATS/plots/08_learning_muscles4_pseudoperson_main.pdf,2026-07-06 07:55:52
+09_loss_muscles4_pseudoperson_main,/home/tahiti/uzi/STATS/plots/09_loss_muscles4_pseudoperson_main.png,/home/tahiti/uzi/STATS/plots/09_loss_muscles4_pseudoperson_main.pdf,2026-07-06 07:55:52
+10_ablation_resolution,/home/tahiti/uzi/STATS/plots/10_ablation_resolution.png,/home/tahiti/uzi/STATS/plots/10_ablation_resolution.pdf,2026-07-06 07:55:53
+11_ablation_loss,/home/tahiti/uzi/STATS/plots/11_ablation_loss.png,/home/tahiti/uzi/STATS/plots/11_ablation_loss.pdf,2026-07-06 07:55:53
+12_ablation_low_data,/home/tahiti/uzi/STATS/plots/12_ablation_low_data.png,/home/tahiti/uzi/STATS/plots/12_ablation_low_data.pdf,2026-07-06 07:55:54
+13_val_vs_test,/home/tahiti/uzi/STATS/plots/13_val_vs_test.png,/home/tahiti/uzi/STATS/plots/13_val_vs_test.pdf,2026-07-06 07:55:55

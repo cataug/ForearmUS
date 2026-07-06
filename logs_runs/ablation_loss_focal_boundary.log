@@ -1,0 +1,122 @@
+================================================================================
+UZI BENCHMARK
+time: 2026-06-27 20:33:05
+torch: 2.6.0+cu124
+cuda: True
+gpu: NVIDIA A100-PCIE-40GB
+work: /home/tahiti/uzi
+images: /home/tahiti/uzi/coco_data/images
+coco: /home/tahiti/uzi/coco_data/result.json
+out: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary
+================================================================================
+COCO images: 1122
+Resolved records: 1122
+Annotations: 6464
+Missing images: 0
+Classes: ['Жир', 'Кожа', 'Кость', 'Мышца', 'Мышца 2', 'Мышца 3', 'Мышца 4']
+Split: series
+Train/Val/Test: 882 143 97
+Models: ['tinyunet', 'segformer_b0', 'adv_tinyunet', 'mask_refiner', 'bbox_oracle']
+
+================================================================================
+RUN: tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary/tinyunet__labels-all7__split-series__size-512__seed-42
+================================================================================
+[tinyunet] epoch 1/15 loss=1.3098 val_dice=0.8376 time=00:01:56
+[tinyunet] epoch 2/15 loss=0.9913 val_dice=0.8773 time=00:01:26
+[tinyunet] epoch 3/15 loss=0.8463 val_dice=0.8740 time=00:01:25
+[tinyunet] epoch 4/15 loss=0.7918 val_dice=0.8925 time=00:01:23
+[tinyunet] epoch 5/15 loss=0.7696 val_dice=0.8960 time=00:01:23
+[tinyunet] epoch 6/15 loss=0.7552 val_dice=0.8980 time=00:01:19
+[tinyunet] epoch 7/15 loss=0.7464 val_dice=0.9051 time=00:01:20
+[tinyunet] epoch 8/15 loss=0.7408 val_dice=0.9102 time=00:01:23
+[tinyunet] epoch 9/15 loss=0.7362 val_dice=0.9065 time=00:01:23
+[tinyunet] epoch 10/15 loss=0.7331 val_dice=0.8951 time=00:01:24
+[tinyunet] epoch 11/15 loss=0.7288 val_dice=0.9047 time=00:01:24
+[tinyunet] epoch 12/15 loss=0.7250 val_dice=0.9074 time=00:01:15
+[tinyunet] epoch 13/15 loss=0.7229 val_dice=0.9081 time=00:01:20
+[tinyunet] epoch 14/15 loss=0.7202 val_dice=0.9070 time=00:01:21
+[tinyunet] epoch 15/15 loss=0.7190 val_dice=0.8892 time=00:01:18
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at /home/tahiti/uzi/models/hf/segformer_b0 and are newly initialized because the shapes did not match:
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([7]) in the model instantiated
+- decode_head.classifier.weight: found shape torch.Size([150, 256, 1, 1]) in the checkpoint and torch.Size([7, 256, 1, 1]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+================================================================================
+RUN: segformer_b0
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary/segformer_b0__labels-all7__split-series__size-512__seed-42
+================================================================================
+[segformer_b0] epoch 1/15 loss=0.9182 val_dice=0.9259 time=00:01:24
+[segformer_b0] epoch 2/15 loss=0.7327 val_dice=0.9357 time=00:01:27
+[segformer_b0] epoch 3/15 loss=0.7148 val_dice=0.9430 time=00:01:31
+[segformer_b0] epoch 4/15 loss=0.7038 val_dice=0.9404 time=00:01:37
+[segformer_b0] epoch 5/15 loss=0.6978 val_dice=0.9394 time=00:01:34
+[segformer_b0] epoch 6/15 loss=0.6917 val_dice=0.9422 time=00:01:35
+[segformer_b0] epoch 7/15 loss=0.6888 val_dice=0.9365 time=00:01:36
+[segformer_b0] epoch 8/15 loss=0.6863 val_dice=0.9440 time=00:01:29
+[segformer_b0] epoch 9/15 loss=0.6823 val_dice=0.9433 time=00:01:35
+[segformer_b0] epoch 10/15 loss=0.6789 val_dice=0.9445 time=00:01:37
+[segformer_b0] epoch 11/15 loss=0.6772 val_dice=0.9380 time=00:01:39
+[segformer_b0] epoch 12/15 loss=0.6760 val_dice=0.9452 time=00:01:36
+[segformer_b0] epoch 13/15 loss=0.6734 val_dice=0.9415 time=00:01:36
+[segformer_b0] epoch 14/15 loss=0.6701 val_dice=0.9455 time=00:01:36
+[segformer_b0] epoch 15/15 loss=0.6703 val_dice=0.9456 time=00:01:42
+
+================================================================================
+RUN: adv_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary/adv_tinyunet__labels-all7__split-series__size-512__seed-42
+================================================================================
+[adv_tinyunet] epoch 1/15 G=1.3735 D=0.1974 val_dice=0.8633
+[adv_tinyunet] epoch 2/15 G=1.0745 D=0.0099 val_dice=0.8907
+[adv_tinyunet] epoch 3/15 G=0.9434 D=0.0834 val_dice=0.8933
+[adv_tinyunet] epoch 4/15 G=0.8544 D=0.3124 val_dice=0.8916
+[adv_tinyunet] epoch 5/15 G=0.8235 D=0.6171 val_dice=0.8917
+[adv_tinyunet] epoch 6/15 G=0.8180 D=0.6945 val_dice=0.9052
+[adv_tinyunet] epoch 7/15 G=0.8134 D=0.6907 val_dice=0.9038
+[adv_tinyunet] epoch 8/15 G=0.8082 D=0.7745 val_dice=0.9018
+[adv_tinyunet] epoch 9/15 G=0.8098 D=0.7569 val_dice=0.8988
+[adv_tinyunet] epoch 10/15 G=0.8034 D=0.7721 val_dice=0.9033
+[adv_tinyunet] epoch 11/15 G=0.8007 D=0.7985 val_dice=0.9015
+[adv_tinyunet] epoch 12/15 G=0.8015 D=0.7709 val_dice=0.9062
+[adv_tinyunet] epoch 13/15 G=0.7995 D=0.7834 val_dice=0.9027
+[adv_tinyunet] epoch 14/15 G=0.7981 D=0.7888 val_dice=0.9057
+[adv_tinyunet] epoch 15/15 G=0.7985 D=0.7894 val_dice=0.8988
+
+================================================================================
+RUN: mask_refiner
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary/mask_refiner__labels-all7__split-series__size-512__seed-42
+================================================================================
+[mask_refiner] epoch 1/15 loss=1.1063 val_dice=0.9988 time=00:01:23
+[mask_refiner] epoch 2/15 loss=0.7782 val_dice=0.9990 time=00:01:21
+[mask_refiner] epoch 3/15 loss=0.6512 val_dice=0.9992 time=00:01:23
+[mask_refiner] epoch 4/15 loss=0.6088 val_dice=0.9995 time=00:01:20
+[mask_refiner] epoch 5/15 loss=0.5927 val_dice=0.9997 time=00:01:16
+[mask_refiner] epoch 6/15 loss=0.5854 val_dice=0.9997 time=00:01:17
+[mask_refiner] epoch 7/15 loss=0.5809 val_dice=0.9999 time=00:01:15
+[mask_refiner] epoch 8/15 loss=0.5783 val_dice=0.9999 time=00:01:22
+[mask_refiner] epoch 9/15 loss=0.5768 val_dice=0.9999 time=00:01:24
+[mask_refiner] epoch 10/15 loss=0.5754 val_dice=1.0000 time=00:01:20
+[mask_refiner] epoch 11/15 loss=0.5747 val_dice=1.0000 time=00:01:20
+[mask_refiner] epoch 12/15 loss=0.5742 val_dice=1.0000 time=00:01:22
+[mask_refiner] epoch 13/15 loss=0.5737 val_dice=1.0000 time=00:01:23
+[mask_refiner] epoch 14/15 loss=0.5733 val_dice=1.0000 time=00:01:22
+[mask_refiner] epoch 15/15 loss=0.5732 val_dice=1.0000 time=00:01:20
+
+================================================================================
+RUN: bbox_oracle
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary/bbox_oracle__labels-all7__split-series__size-512__seed-42
+================================================================================
+
+================================================================================
+DONE
+Summary: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/ablation_loss_focal_boundary/summary_smoke_all7_series_seed42.csv
+          model status error  ... iou_Мышца 2 iou_Мышца 3  iou_Мышца 4
+0      tinyunet     ok        ...    0.979592    0.979592     0.979592
+1  segformer_b0     ok        ...    0.979592    0.979592     0.979592
+2  adv_tinyunet     ok        ...    0.979592    0.979592     0.979592
+3  mask_refiner     ok        ...    0.979592    0.979592     0.979592
+4   bbox_oracle     ok        ...    0.994185    0.989618     0.991943
+
+[5 rows x 26 columns]
+================================================================================
+END JOB: ablation_loss_focal_boundary status=0 time=2026-06-27 22:00:56

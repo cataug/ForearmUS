@@ -1,0 +1,372 @@
+================================================================================
+UZI BENCHMARK
+time: 2026-06-27 09:48:57
+torch: 2.6.0+cu124
+cuda: True
+gpu: NVIDIA A100-PCIE-40GB
+work: /home/tahiti/uzi
+images: /home/tahiti/uzi/coco_data/images
+coco: /home/tahiti/uzi/coco_data/result.json
+out: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main
+================================================================================
+COCO images: 1122
+Resolved records: 1122
+Annotations: 6464
+Missing images: 0
+Classes: ['muscle_union']
+Split: series
+Train/Val/Test: 882 143 97
+Models: ['tinyunet', 'tinyunet_big', 'unet_resnet34', 'segformer_b0', 'segformer_b1', 'dinov2_small', 'dinov2_base', 'clipseg_zero', 'adv_tinyunet', 'temporal_tinyunet', 'mask_refiner', 'bbox_oracle']
+
+================================================================================
+RUN: tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/tinyunet__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[tinyunet] epoch 1/25 loss=0.8309 val_dice=0.6850 time=00:00:55
+[tinyunet] epoch 2/25 loss=0.6792 val_dice=0.6911 time=00:00:55
+[tinyunet] epoch 3/25 loss=0.6289 val_dice=0.7091 time=00:00:57
+[tinyunet] epoch 4/25 loss=0.5941 val_dice=0.7324 time=00:01:01
+[tinyunet] epoch 5/25 loss=0.5658 val_dice=0.6286 time=00:01:00
+[tinyunet] epoch 6/25 loss=0.5413 val_dice=0.6745 time=00:00:59
+[tinyunet] epoch 7/25 loss=0.5280 val_dice=0.7540 time=00:00:57
+[tinyunet] epoch 8/25 loss=0.5097 val_dice=0.7074 time=00:00:56
+[tinyunet] epoch 9/25 loss=0.4989 val_dice=0.7547 time=00:01:01
+[tinyunet] epoch 10/25 loss=0.4814 val_dice=0.7526 time=00:01:00
+[tinyunet] epoch 11/25 loss=0.4736 val_dice=0.7365 time=00:01:00
+[tinyunet] epoch 12/25 loss=0.4615 val_dice=0.7586 time=00:01:01
+[tinyunet] epoch 13/25 loss=0.4518 val_dice=0.7208 time=00:00:59
+[tinyunet] epoch 14/25 loss=0.4374 val_dice=0.7126 time=00:01:00
+[tinyunet] epoch 15/25 loss=0.4346 val_dice=0.6968 time=00:00:56
+[tinyunet] epoch 16/25 loss=0.4331 val_dice=0.7569 time=00:01:00
+[tinyunet] epoch 17/25 loss=0.4228 val_dice=0.7485 time=00:01:00
+[tinyunet] epoch 18/25 loss=0.4168 val_dice=0.7140 time=00:01:01
+[tinyunet] epoch 19/25 loss=0.4060 val_dice=0.7356 time=00:00:58
+[tinyunet] epoch 20/25 loss=0.3986 val_dice=0.6488 time=00:01:04
+[tinyunet] epoch 21/25 loss=0.3955 val_dice=0.7154 time=00:00:56
+[tinyunet] epoch 22/25 loss=0.3925 val_dice=0.7533 time=00:00:46
+[tinyunet] epoch 23/25 loss=0.3836 val_dice=0.7513 time=00:00:55
+[tinyunet] epoch 24/25 loss=0.3749 val_dice=0.7671 time=00:01:00
+[tinyunet] epoch 25/25 loss=0.3702 val_dice=0.7345 time=00:01:01
+
+================================================================================
+RUN: tinyunet_big
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/tinyunet_big__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[tinyunet_big] epoch 1/25 loss=0.8199 val_dice=0.6886 time=00:01:11
+[tinyunet_big] epoch 2/25 loss=0.6797 val_dice=0.7071 time=00:01:12
+[tinyunet_big] epoch 3/25 loss=0.6309 val_dice=0.7262 time=00:01:07
+[tinyunet_big] epoch 4/25 loss=0.5970 val_dice=0.7232 time=00:01:09
+[tinyunet_big] epoch 5/25 loss=0.5671 val_dice=0.7203 time=00:01:12
+[tinyunet_big] epoch 6/25 loss=0.5440 val_dice=0.6464 time=00:01:07
+[tinyunet_big] epoch 7/25 loss=0.5285 val_dice=0.7038 time=00:01:02
+[tinyunet_big] epoch 8/25 loss=0.5129 val_dice=0.7484 time=00:00:57
+[tinyunet_big] epoch 9/25 loss=0.4982 val_dice=0.7336 time=00:01:00
+[tinyunet_big] epoch 10/25 loss=0.4848 val_dice=0.7044 time=00:00:59
+[tinyunet_big] epoch 11/25 loss=0.4699 val_dice=0.6989 time=00:00:55
+[tinyunet_big] epoch 12/25 loss=0.4609 val_dice=0.7570 time=00:00:57
+[tinyunet_big] epoch 13/25 loss=0.4530 val_dice=0.7570 time=00:01:00
+[tinyunet_big] epoch 14/25 loss=0.4436 val_dice=0.7518 time=00:01:07
+[tinyunet_big] epoch 15/25 loss=0.4293 val_dice=0.7588 time=00:01:08
+[tinyunet_big] epoch 16/25 loss=0.4285 val_dice=0.7343 time=00:01:01
+[tinyunet_big] epoch 17/25 loss=0.4154 val_dice=0.7546 time=00:01:05
+[tinyunet_big] epoch 18/25 loss=0.4100 val_dice=0.7598 time=00:01:05
+[tinyunet_big] epoch 19/25 loss=0.4053 val_dice=0.7484 time=00:01:08
+[tinyunet_big] epoch 20/25 loss=0.3917 val_dice=0.7310 time=00:01:07
+[tinyunet_big] epoch 21/25 loss=0.3896 val_dice=0.7347 time=00:01:07
+[tinyunet_big] epoch 22/25 loss=0.3834 val_dice=0.7376 time=00:00:59
+[tinyunet_big] epoch 23/25 loss=0.3720 val_dice=0.7661 time=00:01:01
+[tinyunet_big] epoch 24/25 loss=0.3708 val_dice=0.7663 time=00:01:02
+[tinyunet_big] epoch 25/25 loss=0.3618 val_dice=0.6805 time=00:00:56
+
+================================================================================
+RUN: unet_resnet34
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/unet_resnet34__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[unet_resnet34] epoch 1/25 loss=0.7352 val_dice=0.7676 time=00:00:56
+[unet_resnet34] epoch 2/25 loss=0.5591 val_dice=0.8431 time=00:01:04
+[unet_resnet34] epoch 3/25 loss=0.4926 val_dice=0.8464 time=00:00:50
+[unet_resnet34] epoch 4/25 loss=0.4532 val_dice=0.8332 time=00:00:55
+[unet_resnet34] epoch 5/25 loss=0.4272 val_dice=0.8431 time=00:00:53
+[unet_resnet34] epoch 6/25 loss=0.4015 val_dice=0.8195 time=00:00:50
+[unet_resnet34] epoch 7/25 loss=0.3812 val_dice=0.8371 time=00:00:57
+[unet_resnet34] epoch 8/25 loss=0.3655 val_dice=0.8503 time=00:00:52
+[unet_resnet34] epoch 9/25 loss=0.3555 val_dice=0.8464 time=00:00:49
+[unet_resnet34] epoch 10/25 loss=0.3398 val_dice=0.8567 time=00:00:51
+[unet_resnet34] epoch 11/25 loss=0.3301 val_dice=0.8597 time=00:01:00
+[unet_resnet34] epoch 12/25 loss=0.3157 val_dice=0.8563 time=00:00:56
+[unet_resnet34] epoch 13/25 loss=0.3075 val_dice=0.8328 time=00:00:58
+[unet_resnet34] epoch 14/25 loss=0.3002 val_dice=0.8424 time=00:00:53
+[unet_resnet34] epoch 15/25 loss=0.2946 val_dice=0.8592 time=00:00:55
+[unet_resnet34] epoch 16/25 loss=0.2962 val_dice=0.8450 time=00:00:48
+[unet_resnet34] epoch 17/25 loss=0.2770 val_dice=0.8580 time=00:00:53
+[unet_resnet34] epoch 18/25 loss=0.2746 val_dice=0.8486 time=00:00:52
+[unet_resnet34] epoch 19/25 loss=0.2659 val_dice=0.8567 time=00:01:07
+[unet_resnet34] epoch 20/25 loss=0.2622 val_dice=0.8530 time=00:00:48
+[unet_resnet34] epoch 21/25 loss=0.2659 val_dice=0.8755 time=00:01:01
+[unet_resnet34] epoch 22/25 loss=0.2457 val_dice=0.8702 time=00:00:56
+[unet_resnet34] epoch 23/25 loss=0.2504 val_dice=0.8750 time=00:00:49
+[unet_resnet34] epoch 24/25 loss=0.2400 val_dice=0.8614 time=00:00:49
+[unet_resnet34] epoch 25/25 loss=0.2472 val_dice=0.8472 time=00:00:51
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at /home/tahiti/uzi/models/hf/segformer_b0 and are newly initialized because the shapes did not match:
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([1]) in the model instantiated
+- decode_head.classifier.weight: found shape torch.Size([150, 256, 1, 1]) in the checkpoint and torch.Size([1, 256, 1, 1]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+================================================================================
+RUN: segformer_b0
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/segformer_b0__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[segformer_b0] epoch 1/25 loss=0.5920 val_dice=0.8329 time=00:01:05
+[segformer_b0] epoch 2/25 loss=0.4289 val_dice=0.8502 time=00:01:05
+[segformer_b0] epoch 3/25 loss=0.3946 val_dice=0.8192 time=00:01:10
+[segformer_b0] epoch 4/25 loss=0.3657 val_dice=0.8677 time=00:01:00
+[segformer_b0] epoch 5/25 loss=0.3418 val_dice=0.8625 time=00:01:04
+[segformer_b0] epoch 6/25 loss=0.3253 val_dice=0.8719 time=00:01:06
+[segformer_b0] epoch 7/25 loss=0.3083 val_dice=0.8766 time=00:00:59
+[segformer_b0] epoch 8/25 loss=0.2978 val_dice=0.8337 time=00:01:00
+[segformer_b0] epoch 9/25 loss=0.2882 val_dice=0.8547 time=00:01:03
+[segformer_b0] epoch 10/25 loss=0.2785 val_dice=0.8702 time=00:01:03
+[segformer_b0] epoch 11/25 loss=0.2738 val_dice=0.8547 time=00:01:08
+[segformer_b0] epoch 12/25 loss=0.2645 val_dice=0.8610 time=00:01:04
+[segformer_b0] epoch 13/25 loss=0.2593 val_dice=0.8681 time=00:01:07
+[segformer_b0] epoch 14/25 loss=0.2499 val_dice=0.8637 time=00:01:01
+[segformer_b0] epoch 15/25 loss=0.2498 val_dice=0.8389 time=00:01:13
+[segformer_b0] epoch 16/25 loss=0.2521 val_dice=0.8904 time=00:01:05
+[segformer_b0] epoch 17/25 loss=0.2360 val_dice=0.8410 time=00:01:03
+[segformer_b0] epoch 18/25 loss=0.2355 val_dice=0.8746 time=00:00:58
+[segformer_b0] epoch 19/25 loss=0.2268 val_dice=0.8650 time=00:00:55
+[segformer_b0] epoch 20/25 loss=0.2253 val_dice=0.8603 time=00:00:58
+[segformer_b0] epoch 21/25 loss=0.2186 val_dice=0.8664 time=00:01:09
+[segformer_b0] epoch 22/25 loss=0.2080 val_dice=0.8473 time=00:00:55
+[segformer_b0] epoch 23/25 loss=0.2205 val_dice=0.8615 time=00:01:10
+[segformer_b0] epoch 24/25 loss=0.2169 val_dice=0.8586 time=00:01:11
+[segformer_b0] epoch 25/25 loss=0.2158 val_dice=0.8477 time=00:01:05
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at /home/tahiti/uzi/models/hf/segformer_b1 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 256, 1, 1]) in the checkpoint and torch.Size([1, 256, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([1]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+================================================================================
+RUN: segformer_b1
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/segformer_b1__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[segformer_b1] epoch 1/25 loss=0.5573 val_dice=0.8071 time=00:01:07
+[segformer_b1] epoch 2/25 loss=0.4289 val_dice=0.8184 time=00:01:04
+[segformer_b1] epoch 3/25 loss=0.3699 val_dice=0.8600 time=00:01:01
+[segformer_b1] epoch 4/25 loss=0.3355 val_dice=0.8526 time=00:00:58
+[segformer_b1] epoch 5/25 loss=0.3109 val_dice=0.8332 time=00:01:02
+[segformer_b1] epoch 6/25 loss=0.3022 val_dice=0.8505 time=00:01:13
+[segformer_b1] epoch 7/25 loss=0.2900 val_dice=0.8404 time=00:01:02
+[segformer_b1] epoch 8/25 loss=0.2730 val_dice=0.8427 time=00:01:06
+[segformer_b1] epoch 9/25 loss=0.2613 val_dice=0.8381 time=00:01:02
+[segformer_b1] epoch 10/25 loss=0.2554 val_dice=0.8259 time=00:01:04
+[segformer_b1] epoch 11/25 loss=0.2507 val_dice=0.8631 time=00:01:09
+[segformer_b1] epoch 12/25 loss=0.2351 val_dice=0.8378 time=00:00:56
+[segformer_b1] epoch 13/25 loss=0.2337 val_dice=0.8534 time=00:01:04
+[segformer_b1] epoch 14/25 loss=0.2247 val_dice=0.8361 time=00:01:08
+[segformer_b1] epoch 15/25 loss=0.2193 val_dice=0.8515 time=00:01:02
+[segformer_b1] epoch 16/25 loss=0.2211 val_dice=0.8468 time=00:01:11
+[segformer_b1] epoch 17/25 loss=0.2124 val_dice=0.8289 time=00:01:14
+[segformer_b1] epoch 18/25 loss=0.2108 val_dice=0.8521 time=00:01:13
+[segformer_b1] epoch 19/25 loss=0.2063 val_dice=0.8417 time=00:01:09
+[segformer_b1] epoch 20/25 loss=0.1988 val_dice=0.8419 time=00:01:05
+[segformer_b1] epoch 21/25 loss=0.1932 val_dice=0.8555 time=00:01:13
+[segformer_b1] epoch 22/25 loss=0.1891 val_dice=0.8482 time=00:01:09
+[segformer_b1] epoch 23/25 loss=0.1852 val_dice=0.8491 time=00:01:03
+[segformer_b1] epoch 24/25 loss=0.1909 val_dice=0.8387 time=00:01:03
+[segformer_b1] epoch 25/25 loss=0.1763 val_dice=0.8427 time=00:01:11
+
+================================================================================
+RUN: dinov2_small
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/dinov2_small__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[dinov2_small] epoch 1/25 loss=0.5307 val_dice=0.8137 time=00:00:45
+[dinov2_small] epoch 2/25 loss=0.4330 val_dice=0.8314 time=00:00:50
+[dinov2_small] epoch 3/25 loss=0.3988 val_dice=0.8259 time=00:00:51
+[dinov2_small] epoch 4/25 loss=0.3759 val_dice=0.8241 time=00:00:44
+[dinov2_small] epoch 5/25 loss=0.3591 val_dice=0.8341 time=00:00:55
+[dinov2_small] epoch 6/25 loss=0.3436 val_dice=0.8387 time=00:00:51
+[dinov2_small] epoch 7/25 loss=0.3311 val_dice=0.8232 time=00:00:48
+[dinov2_small] epoch 8/25 loss=0.3283 val_dice=0.8374 time=00:00:50
+[dinov2_small] epoch 9/25 loss=0.3145 val_dice=0.8384 time=00:00:51
+[dinov2_small] epoch 10/25 loss=0.3059 val_dice=0.8371 time=00:00:52
+[dinov2_small] epoch 11/25 loss=0.3040 val_dice=0.8111 time=00:00:46
+[dinov2_small] epoch 12/25 loss=0.2963 val_dice=0.8407 time=00:00:46
+[dinov2_small] epoch 13/25 loss=0.2898 val_dice=0.8422 time=00:00:47
+[dinov2_small] epoch 14/25 loss=0.2855 val_dice=0.8456 time=00:00:45
+[dinov2_small] epoch 15/25 loss=0.2820 val_dice=0.8388 time=00:00:48
+[dinov2_small] epoch 16/25 loss=0.2772 val_dice=0.8339 time=00:00:47
+[dinov2_small] epoch 17/25 loss=0.2679 val_dice=0.8299 time=00:00:50
+[dinov2_small] epoch 18/25 loss=0.2702 val_dice=0.8340 time=00:00:50
+[dinov2_small] epoch 19/25 loss=0.2630 val_dice=0.8479 time=00:00:51
+[dinov2_small] epoch 20/25 loss=0.2602 val_dice=0.8364 time=00:00:51
+[dinov2_small] epoch 21/25 loss=0.2606 val_dice=0.8416 time=00:00:47
+[dinov2_small] epoch 22/25 loss=0.2512 val_dice=0.8269 time=00:00:49
+[dinov2_small] epoch 23/25 loss=0.2519 val_dice=0.8365 time=00:00:51
+[dinov2_small] epoch 24/25 loss=0.2495 val_dice=0.8342 time=00:00:45
+[dinov2_small] epoch 25/25 loss=0.2466 val_dice=0.8446 time=00:00:47
+
+================================================================================
+RUN: dinov2_base
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/dinov2_base__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[dinov2_base] epoch 1/25 loss=0.5122 val_dice=0.8212 time=00:00:54
+[dinov2_base] epoch 2/25 loss=0.4125 val_dice=0.8397 time=00:00:55
+[dinov2_base] epoch 3/25 loss=0.3751 val_dice=0.8297 time=00:00:55
+[dinov2_base] epoch 4/25 loss=0.3525 val_dice=0.8296 time=00:00:57
+[dinov2_base] epoch 5/25 loss=0.3346 val_dice=0.8334 time=00:00:57
+[dinov2_base] epoch 6/25 loss=0.3198 val_dice=0.8259 time=00:00:57
+[dinov2_base] epoch 7/25 loss=0.3094 val_dice=0.8291 time=00:01:00
+[dinov2_base] epoch 8/25 loss=0.2993 val_dice=0.8265 time=00:00:54
+[dinov2_base] epoch 9/25 loss=0.2890 val_dice=0.8259 time=00:01:01
+[dinov2_base] epoch 10/25 loss=0.2823 val_dice=0.8342 time=00:01:00
+[dinov2_base] epoch 11/25 loss=0.2751 val_dice=0.8492 time=00:00:56
+[dinov2_base] epoch 12/25 loss=0.2668 val_dice=0.8361 time=00:00:54
+[dinov2_base] epoch 13/25 loss=0.2672 val_dice=0.8089 time=00:00:54
+[dinov2_base] epoch 14/25 loss=0.2580 val_dice=0.8328 time=00:00:57
+[dinov2_base] epoch 15/25 loss=0.2531 val_dice=0.8306 time=00:00:51
+[dinov2_base] epoch 16/25 loss=0.2481 val_dice=0.8245 time=00:00:52
+[dinov2_base] epoch 17/25 loss=0.2434 val_dice=0.8396 time=00:00:52
+[dinov2_base] epoch 18/25 loss=0.2388 val_dice=0.8277 time=00:00:53
+[dinov2_base] epoch 19/25 loss=0.2380 val_dice=0.8336 time=00:01:02
+[dinov2_base] epoch 20/25 loss=0.2315 val_dice=0.8378 time=00:00:57
+[dinov2_base] epoch 21/25 loss=0.2287 val_dice=0.8370 time=00:00:56
+[dinov2_base] epoch 22/25 loss=0.2255 val_dice=0.8337 time=00:00:53
+[dinov2_base] epoch 23/25 loss=0.2226 val_dice=0.8283 time=00:00:57
+[dinov2_base] epoch 24/25 loss=0.2174 val_dice=0.8412 time=00:00:59
+[dinov2_base] epoch 25/25 loss=0.2134 val_dice=0.8295 time=00:01:01
+Traceback (most recent call last):
+  File "/home/tahiti/uzi/run_uzi_experiments.py", line 1626, in main
+    metrics = eval_clipseg_zero(test_ds, meta, args, run_dir)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/uzi/run_uzi_experiments.py", line 1277, in eval_clipseg_zero
+    logits = F.interpolate(logits.float(), size=(args.img_size, args.img_size), mode="bilinear", align_corners=False)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/nn/functional.py", line 4566, in interpolate
+    raise ValueError(
+ValueError: Input and output must have the same number of spatial dimensions, but got input with spatial dimensions of [1, 224, 224] and output size of (512, 512). Please provide input tensor in (N, C, d1, d2, ...,dK) format and output size in (o1, o2, ...,oK) format.
+
+================================================================================
+RUN: clipseg_zero
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/clipseg_zero__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+FAILED: clipseg_zero
+
+================================================================================
+RUN: adv_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/adv_tinyunet__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[adv_tinyunet] epoch 1/25 G=0.8563 D=0.7171 val_dice=0.6986
+[adv_tinyunet] epoch 2/25 G=0.7425 D=0.3351 val_dice=0.7141
+[adv_tinyunet] epoch 3/25 G=0.7130 D=0.2705 val_dice=0.7348
+[adv_tinyunet] epoch 4/25 G=0.6809 D=0.3188 val_dice=0.7240
+[adv_tinyunet] epoch 5/25 G=0.6735 D=0.2834 val_dice=0.6648
+[adv_tinyunet] epoch 6/25 G=0.6566 D=0.2597 val_dice=0.6460
+[adv_tinyunet] epoch 7/25 G=0.6482 D=0.2654 val_dice=0.7097
+[adv_tinyunet] epoch 8/25 G=0.6284 D=0.3338 val_dice=0.7040
+[adv_tinyunet] epoch 9/25 G=0.6234 D=0.3090 val_dice=0.7107
+[adv_tinyunet] epoch 10/25 G=0.6166 D=0.2810 val_dice=0.7413
+[adv_tinyunet] epoch 11/25 G=0.5956 D=0.2983 val_dice=0.7320
+[adv_tinyunet] epoch 12/25 G=0.5959 D=0.2967 val_dice=0.7283
+[adv_tinyunet] epoch 13/25 G=0.5826 D=0.2943 val_dice=0.7578
+[adv_tinyunet] epoch 14/25 G=0.5767 D=0.3427 val_dice=0.7533
+[adv_tinyunet] epoch 15/25 G=0.5745 D=0.3026 val_dice=0.7464
+[adv_tinyunet] epoch 16/25 G=0.5648 D=0.3655 val_dice=0.7289
+[adv_tinyunet] epoch 17/25 G=0.5739 D=0.3082 val_dice=0.7591
+[adv_tinyunet] epoch 18/25 G=0.5683 D=0.3007 val_dice=0.7528
+[adv_tinyunet] epoch 19/25 G=0.5597 D=0.3146 val_dice=0.7466
+[adv_tinyunet] epoch 20/25 G=0.5543 D=0.3775 val_dice=0.7335
+[adv_tinyunet] epoch 21/25 G=0.5737 D=0.3841 val_dice=0.7654
+[adv_tinyunet] epoch 22/25 G=0.5650 D=0.3318 val_dice=0.7531
+[adv_tinyunet] epoch 23/25 G=0.5642 D=0.3800 val_dice=0.7653
+[adv_tinyunet] epoch 24/25 G=0.5635 D=0.3696 val_dice=0.7541
+[adv_tinyunet] epoch 25/25 G=0.5647 D=0.3395 val_dice=0.7700
+
+================================================================================
+RUN: temporal_tinyunet
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/temporal_tinyunet__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[temporal_tinyunet] epoch 1/25 loss=1.6998 val_dice=0.6956
+[temporal_tinyunet] epoch 2/25 loss=1.3465 val_dice=0.6701
+[temporal_tinyunet] epoch 3/25 loss=1.2174 val_dice=0.7177
+[temporal_tinyunet] epoch 4/25 loss=1.1289 val_dice=0.7192
+[temporal_tinyunet] epoch 5/25 loss=1.0595 val_dice=0.7482
+[temporal_tinyunet] epoch 6/25 loss=1.0079 val_dice=0.6767
+[temporal_tinyunet] epoch 7/25 loss=0.9640 val_dice=0.7306
+[temporal_tinyunet] epoch 8/25 loss=0.9350 val_dice=0.7153
+[temporal_tinyunet] epoch 9/25 loss=0.9040 val_dice=0.6901
+[temporal_tinyunet] epoch 10/25 loss=0.8579 val_dice=0.6944
+[temporal_tinyunet] epoch 11/25 loss=0.8331 val_dice=0.6638
+[temporal_tinyunet] epoch 12/25 loss=0.8029 val_dice=0.7363
+[temporal_tinyunet] epoch 13/25 loss=0.7923 val_dice=0.7307
+[temporal_tinyunet] epoch 14/25 loss=0.7688 val_dice=0.7434
+[temporal_tinyunet] epoch 15/25 loss=0.7456 val_dice=0.7388
+[temporal_tinyunet] epoch 16/25 loss=0.7204 val_dice=0.7409
+[temporal_tinyunet] epoch 17/25 loss=0.7036 val_dice=0.7511
+[temporal_tinyunet] epoch 18/25 loss=0.6954 val_dice=0.7327
+[temporal_tinyunet] epoch 19/25 loss=0.6695 val_dice=0.7400
+[temporal_tinyunet] epoch 20/25 loss=0.6563 val_dice=0.6831
+[temporal_tinyunet] epoch 21/25 loss=0.6416 val_dice=0.7347
+[temporal_tinyunet] epoch 22/25 loss=0.6159 val_dice=0.7566
+[temporal_tinyunet] epoch 23/25 loss=0.6109 val_dice=0.7384
+[temporal_tinyunet] epoch 24/25 loss=0.5983 val_dice=0.7386
+[temporal_tinyunet] epoch 25/25 loss=0.5748 val_dice=0.7333
+
+================================================================================
+RUN: mask_refiner
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/mask_refiner__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+[mask_refiner] epoch 1/25 loss=0.3161 val_dice=0.9992 time=00:00:50
+[mask_refiner] epoch 2/25 loss=0.1018 val_dice=0.9996 time=00:00:48
+[mask_refiner] epoch 3/25 loss=0.0476 val_dice=0.9997 time=00:00:55
+[mask_refiner] epoch 4/25 loss=0.0261 val_dice=0.9999 time=00:00:53
+[mask_refiner] epoch 5/25 loss=0.0162 val_dice=0.9999 time=00:00:52
+[mask_refiner] epoch 6/25 loss=0.0127 val_dice=0.9999 time=00:00:52
+[mask_refiner] epoch 7/25 loss=0.0090 val_dice=0.9999 time=00:00:52
+[mask_refiner] epoch 8/25 loss=0.0068 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 9/25 loss=0.0054 val_dice=1.0000 time=00:00:53
+[mask_refiner] epoch 10/25 loss=0.0047 val_dice=1.0000 time=00:00:53
+[mask_refiner] epoch 11/25 loss=0.0037 val_dice=1.0000 time=00:00:54
+[mask_refiner] epoch 12/25 loss=0.0038 val_dice=1.0000 time=00:00:53
+[mask_refiner] epoch 13/25 loss=0.0032 val_dice=1.0000 time=00:00:48
+[mask_refiner] epoch 14/25 loss=0.0031 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 15/25 loss=0.0026 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 16/25 loss=0.0025 val_dice=1.0000 time=00:00:48
+[mask_refiner] epoch 17/25 loss=0.0023 val_dice=1.0000 time=00:00:52
+[mask_refiner] epoch 18/25 loss=0.0022 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 19/25 loss=0.0025 val_dice=1.0000 time=00:00:48
+[mask_refiner] epoch 20/25 loss=0.0019 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 21/25 loss=0.0020 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 22/25 loss=0.0016 val_dice=1.0000 time=00:00:47
+[mask_refiner] epoch 23/25 loss=0.0016 val_dice=1.0000 time=00:00:52
+[mask_refiner] epoch 24/25 loss=0.0015 val_dice=1.0000 time=00:00:49
+[mask_refiner] epoch 25/25 loss=0.0014 val_dice=1.0000 time=00:00:49
+
+================================================================================
+RUN: bbox_oracle
+RUN_DIR: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/bbox_oracle__labels-muscle_union__split-series__size-512__seed-42
+================================================================================
+
+================================================================================
+DONE
+Summary: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/muscle_union_series_main/summary_smoke_muscle_union_series_seed42.csv
+                model  status  ... iou_macro iou_muscle_union
+0            tinyunet      ok  ...  0.641402         0.641402
+1        tinyunet_big      ok  ...  0.633339         0.633339
+2       unet_resnet34      ok  ...  0.737180         0.737180
+3        segformer_b0      ok  ...  0.739038         0.739038
+4        segformer_b1      ok  ...  0.730731         0.730731
+5        dinov2_small      ok  ...  0.718587         0.718587
+6         dinov2_base      ok  ...  0.729970         0.729970
+7        clipseg_zero  failed  ...       NaN              NaN
+8        adv_tinyunet      ok  ...  0.633207         0.633207
+9   temporal_tinyunet      ok  ...  0.585492         0.585492
+10       mask_refiner      ok  ...  0.999998         0.999998
+11        bbox_oracle      ok  ...  0.596289         0.596289
+
+[12 rows x 14 columns]
+================================================================================
+END JOB: muscle_union_series_main status=0 time=2026-06-27 14:09:56
