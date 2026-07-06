@@ -1,4 +1,4 @@
-# 🩻 ForearmUS
+# ForearmUS
 
 ### Multi-Class Forearm Ultrasound Segmentation  
 #### An artifact-first benchmark for semantic and instance segmentation
