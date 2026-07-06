@@ -1,0 +1,69 @@
+# Environments and caches
+.venv*/
+__pycache__/
+*.py[cod]
+.cache/
+.ipynb_checkpoints/
+
+# Full datasets and archives
+*.zip
+*.ZIP
+/coco_data/images/**
+/coco_data/*.zip
+/models/
+/hf_models/
+
+# Raw training outputs and heavyweight artifacts
+/STATS/**/*.pt
+/STATS/**/*.pth
+/STATS/**/*.ckpt
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.tif
+*.tiff
+
+# System clutter
+*.core
+core.*
+
+# BEGIN ForearmUS publish filter
+# Local environments and caches
+.venv*/
+__pycache__/
+*.py[cod]
+.cache/
+.ipynb_checkpoints/
+
+# Large raw assets and compressed archives
+*.zip
+*.ZIP
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+/models/
+/hf_models/
+/coco_data/images/**
+
+# Model weights and checkpoint binaries
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.safetensors
+*.tflite
+*.mlmodel
+*.h5
+*.keras
+
+# System crash files
+core
+core.*
+*.core
+# END ForearmUS publish filter

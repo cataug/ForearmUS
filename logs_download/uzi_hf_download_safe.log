@@ -1,0 +1,58 @@
+
+================================================================================
+repo: nvidia/segformer-b0-finetuned-ade-512-512
+to: /home/tahiti/uzi/models/hf/segformer_b0
+OK: /home/tahiti/uzi/models/hf/segformer_b0
+
+================================================================================
+repo: nvidia/segformer-b1-finetuned-ade-512-512
+to: /home/tahiti/uzi/models/hf/segformer_b1
+OK: /home/tahiti/uzi/models/hf/segformer_b1
+
+================================================================================
+repo: facebook/dinov2-small
+to: /home/tahiti/uzi/models/hf/dinov2_small
+OK: /home/tahiti/uzi/models/hf/dinov2_small
+
+================================================================================
+repo: facebook/dinov2-base
+to: /home/tahiti/uzi/models/hf/dinov2_base
+OK: /home/tahiti/uzi/models/hf/dinov2_base
+
+================================================================================
+repo: facebook/mask2former-swin-tiny-ade-semantic
+to: /home/tahiti/uzi/models/hf/mask2former_tiny
+OK: /home/tahiti/uzi/models/hf/mask2former_tiny
+
+================================================================================
+repo: CIDAS/clipseg-rd64-refined
+to: /home/tahiti/uzi/models/hf/clipseg_rd64_refined
+OK: /home/tahiti/uzi/models/hf/clipseg_rd64_refined
+
+================================================================================
+repo: wanglab/medsam-vit-base
+to: /home/tahiti/uzi/models/hf/medsam_vit_base
+OK: /home/tahiti/uzi/models/hf/medsam_vit_base
+
+================================================================================
+repo: facebook/sam2.1-hiera-tiny
+to: /home/tahiti/uzi/models/hf/sam2_1_tiny
+OK: /home/tahiti/uzi/models/hf/sam2_1_tiny
+
+================================================================================
+repo: facebook/sam2.1-hiera-small
+to: /home/tahiti/uzi/models/hf/sam2_1_small
+OK: /home/tahiti/uzi/models/hf/sam2_1_small
+
+Saved: /home/tahiti/uzi/logs_download/uzi_hf_download_manifest_safe.json
+
+Summary:
+ok segformer_b0 nvidia/segformer-b0-finetuned-ade-512-512
+ok segformer_b1 nvidia/segformer-b1-finetuned-ade-512-512
+ok dinov2_small facebook/dinov2-small
+ok dinov2_base facebook/dinov2-base
+ok mask2former_tiny facebook/mask2former-swin-tiny-ade-semantic
+ok clipseg_rd64_refined CIDAS/clipseg-rd64-refined
+ok medsam_vit_base wanglab/medsam-vit-base
+ok sam2_1_tiny facebook/sam2.1-hiera-tiny
+ok sam2_1_small facebook/sam2.1-hiera-small

@@ -1,0 +1,11 @@
+model,family,metric,preview_count,run_group,label_mode,split,model_dir
+tinyunet,Tiny U-Net,0.909613498406088,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/tinyunet__labels-all7__split-series__size-512__seed-42
+tinyunet_big,Tiny U-Net,0.907340148165186,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/tinyunet_big__labels-all7__split-series__size-512__seed-42
+unet_resnet34,ResNet U-Net,0.9200415351626096,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/unet_resnet34__labels-all7__split-series__size-512__seed-42
+segformer_b0,SegFormer,0.93184100954257,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/segformer_b0__labels-all7__split-series__size-512__seed-42
+segformer_b1,SegFormer,0.9316363481447756,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/segformer_b1__labels-all7__split-series__size-512__seed-42
+dinov2_small,DINOv2,0.922436862898926,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/dinov2_small__labels-all7__split-series__size-512__seed-42
+dinov2_base,DINOv2,0.9217937580945176,4,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/dinov2_base__labels-all7__split-series__size-512__seed-42
+clipseg_zero,CLIPSeg,0.5691134541703231,8,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/clipseg_zero__labels-all7__split-series__size-512__seed-42
+adv_tinyunet,Adversarial,0.9009648630743878,2,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/adv_tinyunet__labels-all7__split-series__size-512__seed-42
+temporal_tinyunet,Temporal,0.904284039931156,2,all7_series_main,all7,series,/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE/all7_series_main/temporal_tinyunet__labels-all7__split-series__size-512__seed-42

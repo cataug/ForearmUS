@@ -1,0 +1,21 @@
+================================================================================
+UZI STATISTICS COLLECTOR
+time: 2026-07-06 07:55:38
+root: /home/tahiti/uzi
+out: /home/tahiti/uzi/STATS
+================================================================================
+Scanning: runs_FULL_SIDELOAD_SAFE
+Scanning: runs_SMOKE_ALL_core
+Scanning: runs_SMOKE_ALL_core_fixed
+Scanning: runs_SMOKE_ALL_yolo
+Scanning: runs_SMOKE_YOLO_SAFE
+Scanning: runs_seg_smoke
+Scanning: runs_seg_smoke_cpu
+Scanning: runs_seg_smoke_repaired
+================================================================================
+DONE
+Report: /home/tahiti/uzi/STATS/UZI_STATISTICS_REPORT.pdf
+Tables: /home/tahiti/uzi/STATS/tables
+Plots: /home/tahiti/uzi/STATS/plots
+Summary: /home/tahiti/uzi/STATS/SUMMARY.md
+================================================================================

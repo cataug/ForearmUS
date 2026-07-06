@@ -1,0 +1,56 @@
+[
+  {
+    "repo_id": "nvidia/segformer-b0-finetuned-ade-512-512",
+    "tag": "segformer_b0",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/segformer_b0"
+  },
+  {
+    "repo_id": "nvidia/segformer-b1-finetuned-ade-512-512",
+    "tag": "segformer_b1",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/segformer_b1"
+  },
+  {
+    "repo_id": "facebook/dinov2-small",
+    "tag": "dinov2_small",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/dinov2_small"
+  },
+  {
+    "repo_id": "facebook/dinov2-base",
+    "tag": "dinov2_base",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/dinov2_base"
+  },
+  {
+    "repo_id": "facebook/mask2former-swin-tiny-ade-semantic",
+    "tag": "mask2former_tiny",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/mask2former_tiny"
+  },
+  {
+    "repo_id": "CIDAS/clipseg-rd64-refined",
+    "tag": "clipseg_rd64_refined",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/clipseg_rd64_refined"
+  },
+  {
+    "repo_id": "wanglab/medsam-vit-base",
+    "tag": "medsam_vit_base",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/medsam_vit_base"
+  },
+  {
+    "repo_id": "facebook/sam2.1-hiera-tiny",
+    "tag": "sam2_1_tiny",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/sam2_1_tiny"
+  },
+  {
+    "repo_id": "facebook/sam2.1-hiera-small",
+    "tag": "sam2_1_small",
+    "status": "ok",
+    "path": "/home/tahiti/uzi/models/hf/sam2_1_small"
+  }
+]

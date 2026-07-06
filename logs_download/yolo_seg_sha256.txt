@@ -1,0 +1,4 @@
+55ed65c56c91713d23e8402371c6c49a6fd84f257f7dce452e8d70e41dcbe152  /home/tahiti/uzi/models/yolo/yolo11n-seg.pt
+1caa81c0195412efa411b632bcfb8c184939dddb6ae41f6a80c41b211ff257c3  /home/tahiti/uzi/models/yolo/yolo11s-seg.pt
+d39e867b2c3a5dbc1aa764411544b475cb14727bf6af1ec46c238f8bb1351ab9  /home/tahiti/uzi/models/yolo/yolov8n-seg.pt
+c035c6c5f9c48ee962518ef648854c2cc5e60fa404fac443e17d306fdda16543  /home/tahiti/uzi/models/yolo/yolov8s-seg.pt

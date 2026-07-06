@@ -1,0 +1,217 @@
+=== UZI model quick check + symlink repair ===
+WORK=/home/tahiti/uzi
+HF=/home/tahiti/uzi/models/hf
+YOLO=/home/tahiti/uzi/models/yolo
+LINKS=/home/tahiti/uzi/models/linked_existing
+NO pip, NO venv changes.
+
+
+=== SUMMARY ===
+OK: 25
+PARTIAL: 0
+MISSING/BAD: 0
+
+Reports:
+/home/tahiti/uzi/models/_check_reports/uzi_model_check_and_links.csv
+/home/tahiti/uzi/models/_check_reports/uzi_model_check_and_links.md
+/home/tahiti/uzi/models/_check_reports/uzi_model_check_and_links.json
+
+=== EXPECTED HF ===
+ok       | segformer_b0             |   43.32 MB | /home/tahiti/uzi/models/hf/segformer_b0
+ok       | segformer_b1             |  105.00 MB | /home/tahiti/uzi/models/hf/segformer_b1
+ok       | dinov2_small             |  168.37 MB | /home/tahiti/uzi/models/hf/dinov2_small
+ok       | dinov2_base              |  660.65 MB | /home/tahiti/uzi/models/hf/dinov2_base
+ok       | mask2former_tiny         |  181.46 MB | /home/tahiti/uzi/models/hf/mask2former_tiny
+ok       | clipseg_rd64_refined     |    1.12 GB | /home/tahiti/uzi/models/hf/clipseg_rd64_refined
+ok       | medsam_vit_base          |  357.68 MB | /home/tahiti/uzi/models/hf/medsam_vit_base
+ok       | sam2_1_tiny              |  297.50 MB | /home/tahiti/uzi/models/hf/sam2_1_tiny
+ok       | sam2_1_small             |  351.67 MB | /home/tahiti/uzi/models/hf/sam2_1_small
+
+=== YOLO ===
+ok       | yolo11n-seg.pt           |    5.90 MB | /home/tahiti/uzi/models/yolo/yolo11n-seg.pt
+ok       | yolo11s-seg.pt           |   19.71 MB | /home/tahiti/uzi/models/yolo/yolo11s-seg.pt
+ok       | yolov8n-seg.pt           |    6.73 MB | /home/tahiti/uzi/models/yolo/yolov8n-seg.pt
+ok       | yolov8s-seg.pt           |   22.79 MB | /home/tahiti/uzi/models/yolo/yolov8s-seg.pt
+
+=== LINKED EXISTING ===
+ok       | clip_vit_base            |    1.69 GB | /home/tahiti/uzi/models/linked_existing/clip_vit_base
+          -> /home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_base
+ok       | clip_vit_large           |    6.38 GB | /home/tahiti/uzi/models/linked_existing/clip_vit_large
+          -> /home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_large
+ok       | openclip_laion_b32       |    1.13 GB | /home/tahiti/uzi/models/linked_existing/openclip_laion_b32
+          -> /home/tahiti/UME2026/models/hf_cache/openclip/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K
+ok       | siglip_base_patch16_224  |    1.52 GB | /home/tahiti/uzi/models/linked_existing/siglip_base_patch16_224
+          -> /home/tahiti/IconoBench/models/siglip_base_patch16_224
+ok       | grounding_dino_base      |    1.74 GB | /home/tahiti/uzi/models/linked_existing/grounding_dino_base
+          -> /home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_base
+ok       | grounding_dino_tiny      |    1.29 GB | /home/tahiti/uzi/models/linked_existing/grounding_dino_tiny
+          -> /home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_tiny
+ok       | owlvit_base              |    1.14 GB | /home/tahiti/uzi/models/linked_existing/owlvit_base
+          -> /home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_base
+ok       | owlvit_large             |    1.62 GB | /home/tahiti/uzi/models/linked_existing/owlvit_large
+          -> /home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_large
+ok       | blip_vqa_base            |    2.87 GB | /home/tahiti/uzi/models/linked_existing/blip_vqa_base
+          -> /home/tahiti/ACVR/hf_cache/transformers/models--Salesforce--blip-vqa-base
+ok       | stable_diffusion_v1_5    |    1.99 GB | /home/tahiti/uzi/models/linked_existing/stable_diffusion_v1_5
+          -> /home/tahiti/UME2026/models/sd15
+ok       | qwen2_5_vl_3b            |    7.00 GB | /home/tahiti/uzi/models/linked_existing/qwen2_5_vl_3b
+          -> /home/tahiti/ARTeccv/models/qwen2_5_vl_3b_instruct
+ok       | llava_onevision_0_5b     |    1.68 GB | /home/tahiti/uzi/models/linked_existing/llava_onevision_0_5b
+          -> /home/tahiti/ARTeccv/models/llava_onevision_qwen2_0_5b_ov_hf
+
+=== Report ===
+# UZI model quick check and symlink report
+
+Generated: 2026-06-17 21:31:17
+
+- HF dir: `/home/tahiti/uzi/models/hf`
+- YOLO dir: `/home/tahiti/uzi/models/yolo`
+- linked existing dir: `/home/tahiti/uzi/models/linked_existing`
+
+## expected_hf
+
+| status | alias | size | path | link |
+|---|---|---:|---|---|
+| ok | `segformer_b0` | 43.32 MB | `/home/tahiti/uzi/models/hf/segformer_b0` | `` |
+| ok | `segformer_b1` | 105.00 MB | `/home/tahiti/uzi/models/hf/segformer_b1` | `` |
+| ok | `dinov2_small` | 168.37 MB | `/home/tahiti/uzi/models/hf/dinov2_small` | `` |
+| ok | `dinov2_base` | 660.65 MB | `/home/tahiti/uzi/models/hf/dinov2_base` | `` |
+| ok | `mask2former_tiny` | 181.46 MB | `/home/tahiti/uzi/models/hf/mask2former_tiny` | `` |
+| ok | `clipseg_rd64_refined` | 1.12 GB | `/home/tahiti/uzi/models/hf/clipseg_rd64_refined` | `` |
+| ok | `medsam_vit_base` | 357.68 MB | `/home/tahiti/uzi/models/hf/medsam_vit_base` | `` |
+| ok | `sam2_1_tiny` | 297.50 MB | `/home/tahiti/uzi/models/hf/sam2_1_tiny` | `` |
+| ok | `sam2_1_small` | 351.67 MB | `/home/tahiti/uzi/models/hf/sam2_1_small` | `` |
+
+## yolo
+
+| status | alias | size | path | link |
+|---|---|---:|---|---|
+| ok | `yolo11n-seg.pt` | 5.90 MB | `/home/tahiti/uzi/models/yolo/yolo11n-seg.pt` | `` |
+| ok | `yolo11s-seg.pt` | 19.71 MB | `/home/tahiti/uzi/models/yolo/yolo11s-seg.pt` | `` |
+| ok | `yolov8n-seg.pt` | 6.73 MB | `/home/tahiti/uzi/models/yolo/yolov8n-seg.pt` | `` |
+| ok | `yolov8s-seg.pt` | 22.79 MB | `/home/tahiti/uzi/models/yolo/yolov8s-seg.pt` | `` |
+
+## linked_existing
+
+| status | alias | size | path | link |
+|---|---|---:|---|---|
+| ok | `clip_vit_base` | 1.69 GB | `/home/tahiti/uzi/models/linked_existing/clip_vit_base` | `/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_base` |
+| ok | `clip_vit_large` | 6.38 GB | `/home/tahiti/uzi/models/linked_existing/clip_vit_large` | `/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_large` |
+| ok | `openclip_laion_b32` | 1.13 GB | `/home/tahiti/uzi/models/linked_existing/openclip_laion_b32` | `/home/tahiti/UME2026/models/hf_cache/openclip/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K` |
+| ok | `siglip_base_patch16_224` | 1.52 GB | `/home/tahiti/uzi/models/linked_existing/siglip_base_patch16_224` | `/home/tahiti/IconoBench/models/siglip_base_patch16_224` |
+| ok | `grounding_dino_base` | 1.74 GB | `/home/tahiti/uzi/models/linked_existing/grounding_dino_base` | `/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_base` |
+| ok | `grounding_dino_tiny` | 1.29 GB | `/home/tahiti/uzi/models/linked_existing/grounding_dino_tiny` | `/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_tiny` |
+| ok | `owlvit_base` | 1.14 GB | `/home/tahiti/uzi/models/linked_existing/owlvit_base` | `/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_base` |
+| ok | `owlvit_large` | 1.62 GB | `/home/tahiti/uzi/models/linked_existing/owlvit_large` | `/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_large` |
+| ok | `blip_vqa_base` | 2.87 GB | `/home/tahiti/uzi/models/linked_existing/blip_vqa_base` | `/home/tahiti/ACVR/hf_cache/transformers/models--Salesforce--blip-vqa-base` |
+| ok | `stable_diffusion_v1_5` | 1.99 GB | `/home/tahiti/uzi/models/linked_existing/stable_diffusion_v1_5` | `/home/tahiti/UME2026/models/sd15` |
+| ok | `qwen2_5_vl_3b` | 7.00 GB | `/home/tahiti/uzi/models/linked_existing/qwen2_5_vl_3b` | `/home/tahiti/ARTeccv/models/qwen2_5_vl_3b_instruct` |
+| ok | `llava_onevision_0_5b` | 1.68 GB | `/home/tahiti/uzi/models/linked_existing/llava_onevision_0_5b` | `/home/tahiti/ARTeccv/models/llava_onevision_qwen2_0_5b_ov_hf` |
+
+
+=== Tree ===
+/home/tahiti/uzi/models
+/home/tahiti/uzi/models/_check_reports
+/home/tahiti/uzi/models/_check_reports/uzi_model_check_and_links.csv
+/home/tahiti/uzi/models/_check_reports/uzi_model_check_and_links.json
+/home/tahiti/uzi/models/_check_reports/uzi_model_check_and_links.md
+/home/tahiti/uzi/models/hf
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/.cache
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/config.json
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/.gitattributes
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/merges.txt
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/model.safetensors
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/preprocessor_config.json
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/pytorch_model.bin
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/README.md
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/special_tokens_map.json
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/tokenizer_config.json
+/home/tahiti/uzi/models/hf/clipseg_rd64_refined/vocab.json
+/home/tahiti/uzi/models/hf/dinov2_base
+/home/tahiti/uzi/models/hf/dinov2_base/.cache
+/home/tahiti/uzi/models/hf/dinov2_base/config.json
+/home/tahiti/uzi/models/hf/dinov2_base/.gitattributes
+/home/tahiti/uzi/models/hf/dinov2_base/model.safetensors
+/home/tahiti/uzi/models/hf/dinov2_base/preprocessor_config.json
+/home/tahiti/uzi/models/hf/dinov2_base/pytorch_model.bin
+/home/tahiti/uzi/models/hf/dinov2_base/README.md
+/home/tahiti/uzi/models/hf/dinov2_small
+/home/tahiti/uzi/models/hf/dinov2_small/.cache
+/home/tahiti/uzi/models/hf/dinov2_small/config.json
+/home/tahiti/uzi/models/hf/dinov2_small/.gitattributes
+/home/tahiti/uzi/models/hf/dinov2_small/model.safetensors
+/home/tahiti/uzi/models/hf/dinov2_small/preprocessor_config.json
+/home/tahiti/uzi/models/hf/dinov2_small/pytorch_model.bin
+/home/tahiti/uzi/models/hf/dinov2_small/README.md
+/home/tahiti/uzi/models/hf/mask2former_tiny
+/home/tahiti/uzi/models/hf/mask2former_tiny/.cache
+/home/tahiti/uzi/models/hf/mask2former_tiny/config.json
+/home/tahiti/uzi/models/hf/mask2former_tiny/.gitattributes
+/home/tahiti/uzi/models/hf/mask2former_tiny/preprocessor_config.json
+/home/tahiti/uzi/models/hf/mask2former_tiny/pytorch_model.bin
+/home/tahiti/uzi/models/hf/mask2former_tiny/README.md
+/home/tahiti/uzi/models/hf/medsam_vit_base
+/home/tahiti/uzi/models/hf/medsam_vit_base/.cache
+/home/tahiti/uzi/models/hf/medsam_vit_base/config.json
+/home/tahiti/uzi/models/hf/medsam_vit_base/.gitattributes
+/home/tahiti/uzi/models/hf/medsam_vit_base/preprocessor_config.json
+/home/tahiti/uzi/models/hf/medsam_vit_base/pytorch_model.bin
+/home/tahiti/uzi/models/hf/medsam_vit_base/README.md
+/home/tahiti/uzi/models/hf/sam2_1_small
+/home/tahiti/uzi/models/hf/sam2_1_small/.cache
+/home/tahiti/uzi/models/hf/sam2_1_small/config.json
+/home/tahiti/uzi/models/hf/sam2_1_small/.gitattributes
+/home/tahiti/uzi/models/hf/sam2_1_small/model.safetensors
+/home/tahiti/uzi/models/hf/sam2_1_small/preprocessor_config.json
+/home/tahiti/uzi/models/hf/sam2_1_small/processor_config.json
+/home/tahiti/uzi/models/hf/sam2_1_small/README.md
+/home/tahiti/uzi/models/hf/sam2_1_small/sam2.1_hiera_small.pt
+/home/tahiti/uzi/models/hf/sam2_1_small/sam2.1_hiera_s.yaml
+/home/tahiti/uzi/models/hf/sam2_1_small/video_preprocessor_config.json
+/home/tahiti/uzi/models/hf/sam2_1_tiny
+/home/tahiti/uzi/models/hf/sam2_1_tiny/.cache
+/home/tahiti/uzi/models/hf/sam2_1_tiny/config.json
+/home/tahiti/uzi/models/hf/sam2_1_tiny/.gitattributes
+/home/tahiti/uzi/models/hf/sam2_1_tiny/model.safetensors
+/home/tahiti/uzi/models/hf/sam2_1_tiny/preprocessor_config.json
+/home/tahiti/uzi/models/hf/sam2_1_tiny/processor_config.json
+/home/tahiti/uzi/models/hf/sam2_1_tiny/README.md
+/home/tahiti/uzi/models/hf/sam2_1_tiny/sam2.1_hiera_tiny.pt
+/home/tahiti/uzi/models/hf/sam2_1_tiny/sam2.1_hiera_t.yaml
+/home/tahiti/uzi/models/hf/sam2_1_tiny/video_preprocessor_config.json
+/home/tahiti/uzi/models/hf/segformer_b0
+/home/tahiti/uzi/models/hf/segformer_b0/.cache
+/home/tahiti/uzi/models/hf/segformer_b0/config.json
+/home/tahiti/uzi/models/hf/segformer_b0/.gitattributes
+/home/tahiti/uzi/models/hf/segformer_b0/model.safetensors
+/home/tahiti/uzi/models/hf/segformer_b0/preprocessor_config.json
+/home/tahiti/uzi/models/hf/segformer_b0/pytorch_model.bin
+/home/tahiti/uzi/models/hf/segformer_b0/README.md
+/home/tahiti/uzi/models/hf/segformer_b0/tf_model.h5
+/home/tahiti/uzi/models/hf/segformer_b1
+/home/tahiti/uzi/models/hf/segformer_b1/.cache
+/home/tahiti/uzi/models/hf/segformer_b1/config.json
+/home/tahiti/uzi/models/hf/segformer_b1/.gitattributes
+/home/tahiti/uzi/models/hf/segformer_b1/preprocessor_config.json
+/home/tahiti/uzi/models/hf/segformer_b1/pytorch_model.bin
+/home/tahiti/uzi/models/hf/segformer_b1/README.md
+/home/tahiti/uzi/models/hf/segformer_b1/tf_model.h5
+/home/tahiti/uzi/models/linked_existing
+/home/tahiti/uzi/models/linked_existing/blip_vqa_base
+/home/tahiti/uzi/models/linked_existing/clip_vit_base
+/home/tahiti/uzi/models/linked_existing/clip_vit_large
+/home/tahiti/uzi/models/linked_existing/grounding_dino_base
+/home/tahiti/uzi/models/linked_existing/grounding_dino_tiny
+/home/tahiti/uzi/models/linked_existing/llava_onevision_0_5b
+/home/tahiti/uzi/models/linked_existing/openclip_laion_b32
+/home/tahiti/uzi/models/linked_existing/owlvit_base
+/home/tahiti/uzi/models/linked_existing/owlvit_large
+/home/tahiti/uzi/models/linked_existing/qwen2_5_vl_3b
+/home/tahiti/uzi/models/linked_existing/siglip_base_patch16_224
+/home/tahiti/uzi/models/linked_existing/stable_diffusion_v1_5
+/home/tahiti/uzi/models/yolo
+/home/tahiti/uzi/models/yolo/yolo11n-seg.pt
+/home/tahiti/uzi/models/yolo/yolo11s-seg.pt
+/home/tahiti/uzi/models/yolo/yolov8n-seg.pt
+/home/tahiti/uzi/models/yolo/yolov8s-seg.pt

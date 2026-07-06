@@ -1,0 +1,16 @@
+figure,png,pdf,created_at
+00_method_overview,/home/tahiti/uzi/STATS/QUALITATIVE/pages/00_method_overview.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/00_method_overview.pdf,2026-07-06 08:28:29
+01_same_sample_01_sample_3_0376,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_01_sample_3_0376.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_01_sample_3_0376.pdf,2026-07-06 08:28:42
+01_same_sample_02_sample_2858_0378,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_02_sample_2858_0378.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_02_sample_2858_0378.pdf,2026-07-06 08:28:54
+01_same_sample_03_sample_2_0231,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_03_sample_2_0231.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_03_sample_2_0231.pdf,2026-07-06 08:29:04
+01_same_sample_04_sample_466_0232,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_04_sample_466_0232.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/01_same_sample_04_sample_466_0232.pdf,2026-07-06 08:29:14
+02_story_tinyunet,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_tinyunet.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_tinyunet.pdf,2026-07-06 08:29:21
+02_story_tinyunet_big,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_tinyunet_big.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_tinyunet_big.pdf,2026-07-06 08:29:28
+02_story_unet_resnet34,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_unet_resnet34.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_unet_resnet34.pdf,2026-07-06 08:29:34
+02_story_segformer_b0,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_segformer_b0.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_segformer_b0.pdf,2026-07-06 08:29:41
+02_story_segformer_b1,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_segformer_b1.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_segformer_b1.pdf,2026-07-06 08:29:47
+02_story_dinov2_small,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_dinov2_small.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_dinov2_small.pdf,2026-07-06 08:29:54
+02_story_dinov2_base,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_dinov2_base.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_dinov2_base.pdf,2026-07-06 08:30:01
+02_story_clipseg_zero,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_clipseg_zero.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_clipseg_zero.pdf,2026-07-06 08:30:03
+02_story_adv_tinyunet,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_adv_tinyunet.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_adv_tinyunet.pdf,2026-07-06 08:30:04
+02_story_temporal_tinyunet,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_temporal_tinyunet.png,/home/tahiti/uzi/STATS/QUALITATIVE/pages/02_story_temporal_tinyunet.pdf,2026-07-06 08:30:06

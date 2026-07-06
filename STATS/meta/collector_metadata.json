@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-07-06 07:55:40",
+  "root": "/home/tahiti/uzi",
+  "out": "/home/tahiti/uzi/STATS",
+  "run_roots": [
+    "/home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE",
+    "/home/tahiti/uzi/runs_SMOKE_ALL_core",
+    "/home/tahiti/uzi/runs_SMOKE_ALL_core_fixed",
+    "/home/tahiti/uzi/runs_SMOKE_ALL_yolo",
+    "/home/tahiti/uzi/runs_SMOKE_YOLO_SAFE",
+    "/home/tahiti/uzi/runs_seg_smoke",
+    "/home/tahiti/uzi/runs_seg_smoke_cpu",
+    "/home/tahiti/uzi/runs_seg_smoke_repaired"
+  ],
+  "raw_result_rows": 499,
+  "canonical_result_rows": 169,
+  "history_rows": 2331,
+  "history_files": 135,
+  "job_status_rows": 40
+}

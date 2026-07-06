@@ -1,0 +1,396 @@
+﻿architectures,config_files,config_model_type,dir,direct_weight_config_size_bytes,direct_weight_config_size_human,estimated_dir_size_bytes,estimated_dir_size_human,estimated_file_count,hf_model_name,modified,n_direct_config_files,n_direct_weight_files,size_scan_truncated,weight_files
+,,,/home/tahiti/.cache,0,0.00 B,155014629,147.83 MB,2500,,,0,0,True,
+,,,/home/tahiti/.cache/conda/pkgs/cache,0,0.00 B,11040380,10.53 MB,1656,,,0,0,False,
+,,,/home/tahiti/.cache/gstreamer-1.0,418819,409.00 KB,418819,409.00 KB,1,,2026-04-24 15:40:17,0,1,False,registry.x86_64.bin
+,,,/home/tahiti/.cache/huggingface,0,0.00 B,36435791417,33.93 GB,280,,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--Qwen--Qwen2.5-Coder-7B-Instruct,0,0.00 B,0,0.00 B,0,Qwen/Qwen2.5-Coder-7B-Instruct,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--bert-base-uncased,0,0.00 B,0,0.00 B,0,bert-base-uncased,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--distilbert-base-uncased,0,0.00 B,0,0.00 B,0,distilbert-base-uncased,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--google--electra-small-discriminator,0,0.00 B,0,0.00 B,0,google/electra-small-discriminator,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--intfloat--e5-small-v2,0,0.00 B,0,0.00 B,0,intfloat/e5-small-v2,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K,0,0.00 B,0,0.00 B,0,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--prajjwal1--bert-mini,0,0.00 B,0,0.00 B,0,prajjwal1/bert-mini,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/.locks/models--prajjwal1--bert-tiny,0,0.00 B,0,0.00 B,0,prajjwal1/bert-tiny,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/datasets--HuggingFaceM4--FairFace,0,0.00 B,40,40.00 B,1,,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--EleutherAI--gpt-neo-125M,0,0.00 B,40,40.00 B,2,EleutherAI/gpt-neo-125M,,0,0,False,
+,adapter_config.json,,/home/tahiti/.cache/huggingface/hub/models--EleutherAI--gpt-neo-125M/.no_exist/21def0189f5705e2521767faed922f1f15e7d7db,0,0.00 B,0,0.00 B,1,EleutherAI/gpt-neo-125M,2026-05-28 19:44:47,1,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--EleutherAI--pythia-1b,0,0.00 B,40,40.00 B,1,EleutherAI/pythia-1b,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--EleutherAI--pythia-410m,0,0.00 B,40,40.00 B,1,EleutherAI/pythia-410m,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--HuggingFaceTB--SmolLM2-1.7B,0,0.00 B,40,40.00 B,1,HuggingFaceTB/SmolLM2-1.7B,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct,0,0.00 B,40,40.00 B,2,Qwen/Qwen2.5-0.5B-Instruct,,0,0,False,
+,adapter_config.json,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/.no_exist/7ae557604adf67be50417f59c2c2f167def9a775,0,0.00 B,0,0.00 B,1,Qwen/Qwen2.5-0.5B-Instruct,2026-05-28 19:45:04,1,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B,0,0.00 B,40,40.00 B,1,Qwen/Qwen2.5-1.5B,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct,0,0.00 B,40,40.00 B,1,Qwen/Qwen2.5-1.5B-Instruct,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B,0,0.00 B,40,40.00 B,1,Qwen/Qwen2.5-3B,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct,0,0.00 B,22976610,21.91 MB,14,Qwen/Qwen2.5-Coder-7B-Instruct,,0,0,False,
+,special_tokens_map.json,,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct/.no_exist/c03e6d358207e414f1eca0bb1891e29f1db0e242,0,0.00 B,0,0.00 B,3,Qwen/Qwen2.5-Coder-7B-Instruct,2026-04-30 15:09:46,1,0,False,
+Qwen2ForCausalLM,config.json; tokenizer_config.json,qwen2,/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct/snapshots/c03e6d358207e414f1eca0bb1891e29f1db0e242,7968,7.78 KB,11488285,10.96 MB,5,Qwen/Qwen2.5-Coder-7B-Instruct,2026-04-30 15:09:44,2,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--TinyLlama--TinyLlama-1.1B-Chat-v1.0,0,0.00 B,40,40.00 B,1,TinyLlama/TinyLlama-1.1B-Chat-v1.0,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--bert-base-uncased,0,0.00 B,1396416,1.33 MB,12,bert-base-uncased,,0,0,False,
+,special_tokens_map.json,,/home/tahiti/.cache/huggingface/hub/models--bert-base-uncased/.no_exist/86b5e0934494bd15c9632b12f734a8a67f723594,0,0.00 B,0,0.00 B,3,bert-base-uncased,2026-05-25 12:55:47,1,0,False,
+BertForMaskedLM,config.json; tokenizer_config.json,bert,/home/tahiti/.cache/huggingface/hub/models--bert-base-uncased/snapshots/86b5e0934494bd15c9632b12f734a8a67f723594,618,618.00 B,698188,681.82 KB,4,bert-base-uncased,2026-05-25 12:55:45,2,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--distilbert-base-uncased,0,0.00 B,537305778,512.41 MB,14,distilbert-base-uncased,,0,0,False,
+,special_tokens_map.json,,/home/tahiti/.cache/huggingface/hub/models--distilbert-base-uncased/.no_exist/12040accade4e8a0f71eabdb258fecc2e7e948be,0,0.00 B,0,0.00 B,3,distilbert-base-uncased,2026-05-25 12:55:36,1,0,False,
+DistilBertForMaskedLM,config.json; tokenizer_config.json,distilbert,/home/tahiti/.cache/huggingface/hub/models--distilbert-base-uncased/snapshots/12040accade4e8a0f71eabdb258fecc2e7e948be,267955299,255.54 MB,268652869,256.21 MB,5,distilbert-base-uncased,2026-05-25 12:55:43,2,1,False,model.safetensors
+,,,/home/tahiti/.cache/huggingface/hub/models--distilgpt2,0,0.00 B,40,40.00 B,2,distilgpt2,,0,0,False,
+,adapter_config.json,,/home/tahiti/.cache/huggingface/hub/models--distilgpt2/.no_exist/2290a62682d06624634c1f46a6ad5be0f47f38aa,0,0.00 B,0,0.00 B,1,distilgpt2,2026-05-28 19:43:50,1,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--facebook--dinov2-small,0,0.00 B,40,40.00 B,1,facebook/dinov2-small,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--facebook--opt-1.3b,0,0.00 B,40,40.00 B,1,facebook/opt-1.3b,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--facebook--opt-350m,0,0.00 B,40,40.00 B,1,facebook/opt-350m,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--google--electra-small-discriminator,0,0.00 B,218327876,208.21 MB,19,google/electra-small-discriminator,,0,0,False,
+,special_tokens_map.json,,/home/tahiti/.cache/huggingface/hub/models--google--electra-small-discriminator/.no_exist/fa8239aadc095e9164941d05878b98afe9b953c3,0,0.00 B,0,0.00 B,5,google/electra-small-discriminator,2026-05-25 13:15:34,1,1,False,model.safetensors
+,,,/home/tahiti/.cache/huggingface/hub/models--google--electra-small-discriminator/snapshots/7964615d0e87d3862556bbac0a8f531a3e9f694f,54220252,51.71 MB,54220252,51.71 MB,1,google/electra-small-discriminator,2026-05-25 13:15:42,0,1,False,model.safetensors
+ElectraForPreTraining,config.json; tokenizer_config.json,electra,/home/tahiti/.cache/huggingface/hub/models--google--electra-small-discriminator/snapshots/fa8239aadc095e9164941d05878b98afe9b953c3,54246076,51.73 MB,54943646,52.40 MB,5,google/electra-small-discriminator,2026-05-25 13:15:38,2,1,False,pytorch_model.bin
+,,,/home/tahiti/.cache/huggingface/hub/models--google--gemma-2-2b,0,0.00 B,40,40.00 B,1,google/gemma-2-2b,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--google--gemma-3-1b-it,0,0.00 B,40,40.00 B,1,google/gemma-3-1b-it,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--google--siglip-base-patch16-224,0,0.00 B,40,40.00 B,1,google/siglip-base-patch16-224,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--gpt2,0,0.00 B,40,40.00 B,2,gpt2,,0,0,False,
+,adapter_config.json,,/home/tahiti/.cache/huggingface/hub/models--gpt2/.no_exist/607a30d783dfa663caf39e06633721c8d4cfcd7e,0,0.00 B,0,0.00 B,1,gpt2,2026-05-28 19:44:12,1,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--intfloat--e5-small-v2,0,0.00 B,268957434,256.50 MB,28,intfloat/e5-small-v2,,0,0,False,
+,preprocessor_config.json; adapter_config.json,,/home/tahiti/.cache/huggingface/hub/models--intfloat--e5-small-v2/.no_exist/ffb93f3bd4047442299a41ebb6fa998a38507c52,0,0.00 B,0,0.00 B,7,intfloat/e5-small-v2,2026-06-12 19:22:20,2,0,False,
+BertModel,config.json; tokenizer_config.json; special_tokens_map.json,bert,/home/tahiti/.cache/huggingface/hub/models--intfloat--e5-small-v2/snapshots/ffb93f3bd4047442299a41ebb6fa998a38507c52,133467358,127.28 MB,134478697,128.25 MB,10,intfloat/e5-small-v2,2026-06-12 19:22:22,3,1,False,model.safetensors
+,config.json,,/home/tahiti/.cache/huggingface/hub/models--intfloat--e5-small-v2/snapshots/ffb93f3bd4047442299a41ebb6fa998a38507c52/1_Pooling,200,200.00 B,200,200.00 B,1,intfloat/e5-small-v2,2026-06-12 19:22:22,1,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K,0,0.00 B,1210286672,1.13 GB,3,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K/snapshots/1a25a446712ba5ee05982a381eed697ef9b435cf,605143316,577.11 MB,605143316,577.11 MB,1,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,2026-06-12 19:18:19,0,1,False,open_clip_model.safetensors
+,,,/home/tahiti/.cache/huggingface/hub/models--meta-llama--Llama-3.2-1B,0,0.00 B,40,40.00 B,1,meta-llama/Llama-3.2-1B,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--meta-llama--Llama-3.2-3B,0,0.00 B,40,40.00 B,1,meta-llama/Llama-3.2-3B,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--microsoft--Phi-3.5-mini-instruct,0,0.00 B,40,40.00 B,1,microsoft/Phi-3.5-mini-instruct,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--openai--clip-vit-base-patch32,0,0.00 B,40,40.00 B,1,openai/clip-vit-base-patch32,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-mini,0,0.00 B,180384158,172.03 MB,10,prajjwal1/bert-mini,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-mini/.no_exist/5e123abc2480f0c4b4cac186d3b3f09299c258fc,0,0.00 B,0,0.00 B,2,prajjwal1/bert-mini,2026-05-25 13:15:28,0,1,False,model.safetensors
+,config.json,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-mini/snapshots/5e123abc2480f0c4b4cac186d3b3f09299c258fc,45107271,43.02 MB,45107271,43.02 MB,2,prajjwal1/bert-mini,2026-05-25 13:15:32,1,1,False,pytorch_model.bin
+,,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-mini/snapshots/a673a9d68ec94aa4429ab26e79f756e60b1cdd88,45084768,43.00 MB,45084768,43.00 MB,1,prajjwal1/bert-mini,2026-05-25 13:15:35,0,1,False,model.safetensors
+,,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-tiny,0,0.00 B,71000092,67.71 MB,10,prajjwal1/bert-tiny,,0,0,False,
+,,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-tiny/.no_exist/6f75de8b60a9f8a2fdf7b69cbd86d9e64bcb3837,0,0.00 B,0,0.00 B,2,prajjwal1/bert-tiny,2026-05-25 13:15:24,0,1,False,model.safetensors
+,,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-tiny/snapshots/1c438adbccfa64a16f56303a06645683219bafa4,17743328,16.92 MB,17743328,16.92 MB,1,prajjwal1/bert-tiny,2026-05-25 13:15:29,0,1,False,model.safetensors
+,config.json,,/home/tahiti/.cache/huggingface/hub/models--prajjwal1--bert-tiny/snapshots/6f75de8b60a9f8a2fdf7b69cbd86d9e64bcb3837,17756678,16.93 MB,17756678,16.93 MB,2,prajjwal1/bert-tiny,2026-05-25 13:15:26,1,1,False,pytorch_model.bin
+,,,/home/tahiti/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2,0,0.00 B,40,40.00 B,1,sentence-transformers/all-MiniLM-L6-v2,,0,0,False,
+,,,/home/tahiti/.cache/mesa_shader_cache,0,0.00 B,2369600,2.26 MB,339,,,0,0,False,
+,,,/home/tahiti/.cache/mesa_shader_cache_db,0,0.00 B,1832657,1.75 MB,102,,,0,0,False,
+,,,/home/tahiti/.cache/torch/hub/checkpoints,78581523,74.94 MB,78581523,74.94 MB,3,,2026-06-13 06:39:23,0,3,False,efficientnet_b0_rwightman-7f5810bc.pth; resnet18-f37072fd.pth; mobilenet_v3_small-047dcff4.pth
+,,,/home/tahiti/.npm/_cacache,0,0.00 B,21176310,20.20 MB,162,,,0,0,False,
+,,,/home/tahiti/.nv/ComputeCache,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,,,/home/tahiti/.ollama/models,0,0.00 B,8813775148,8.21 GB,9,,,0,0,False,
+,,,/home/tahiti/ACVR/.ipynb_checkpoints,0,0.00 B,26779444,25.54 MB,1,,,0,0,False,
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A1_no_focal_loss_seed42,44782724,42.71 MB,44938128,42.86 MB,7,,2026-06-13 07:17:31,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A1_no_focal_loss_seed43,44782724,42.71 MB,44939874,42.86 MB,7,,2026-06-13 07:20:18,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A1_no_focal_loss_seed44,44782724,42.71 MB,44940060,42.86 MB,7,,2026-06-13 07:22:53,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A2_no_balanced_sampler_seed42,44782724,42.71 MB,44938965,42.86 MB,7,,2026-06-13 07:24:57,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A2_no_balanced_sampler_seed43,44782724,42.71 MB,44940143,42.86 MB,7,,2026-06-13 07:27:05,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A2_no_balanced_sampler_seed44,44782724,42.71 MB,44940859,42.86 MB,7,,2026-06-13 07:29:35,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A3_no_safety_calibration_seed42,44782724,42.71 MB,44939988,42.86 MB,7,,2026-06-13 07:32:35,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A3_no_safety_calibration_seed43,44782724,42.71 MB,44939061,42.86 MB,7,,2026-06-13 07:34:44,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A3_no_safety_calibration_seed44,44782724,42.71 MB,44941625,42.86 MB,7,,2026-06-13 07:37:24,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A4_no_abstention_gate_seed42,44782724,42.71 MB,44938507,42.86 MB,7,,2026-06-13 07:39:21,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A4_no_abstention_gate_seed43,44782724,42.71 MB,44937318,42.86 MB,7,,2026-06-13 07:42:00,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A4_no_abstention_gate_seed44,44782724,42.71 MB,44938606,42.86 MB,7,,2026-06-13 07:45:06,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B2_frozen_resnet18_seed42,44782724,42.71 MB,44938959,42.86 MB,7,,2026-06-13 06:31:57,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B2_frozen_resnet18_seed43,44782724,42.71 MB,44940266,42.86 MB,7,,2026-06-13 06:36:19,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B2_frozen_resnet18_seed44,44782724,42.71 MB,44940059,42.86 MB,7,,2026-06-13 06:37:47,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B3_frozen_efficientnet_b0_seed42,16319966,15.56 MB,16477264,15.71 MB,7,,2026-06-13 06:39:29,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B3_frozen_efficientnet_b0_seed43,16319966,15.56 MB,16477211,15.71 MB,7,,2026-06-13 06:43:31,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B3_frozen_efficientnet_b0_seed44,16319966,15.56 MB,16477291,15.71 MB,7,,2026-06-13 06:45:37,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B4_mobilenetv3_binary_ft_seed42,6202914,5.92 MB,6359366,6.06 MB,7,,2026-06-13 06:47:11,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B4_mobilenetv3_binary_ft_seed43,6202914,5.92 MB,6359449,6.06 MB,7,,2026-06-13 06:49:37,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B4_mobilenetv3_binary_ft_seed44,6202914,5.92 MB,6361157,6.07 MB,7,,2026-06-13 06:52:17,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B5_resnet18_binary_ft_seed42,44782724,42.71 MB,44940753,42.86 MB,7,,2026-06-13 06:54:52,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B5_resnet18_binary_ft_seed43,44782724,42.71 MB,44941581,42.86 MB,7,,2026-06-13 06:57:22,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B5_resnet18_binary_ft_seed44,44782724,42.71 MB,44939396,42.86 MB,7,,2026-06-13 07:00:14,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M1_safeegonav_balanced_seed42,44782724,42.71 MB,44939067,42.86 MB,7,,2026-06-13 07:02:01,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M1_safeegonav_balanced_seed43,44782724,42.71 MB,44938388,42.86 MB,7,,2026-06-13 07:05:26,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M1_safeegonav_balanced_seed44,44782724,42.71 MB,44938831,42.86 MB,7,,2026-06-13 07:08:03,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M2_safeegonav_safety_seed42,44782724,42.71 MB,44936146,42.85 MB,7,,2026-06-13 07:09:32,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M2_safeegonav_safety_seed43,44782724,42.71 MB,44936592,42.85 MB,7,,2026-06-13 07:12:51,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M2_safeegonav_safety_seed44,44782724,42.71 MB,44938177,42.86 MB,7,,2026-06-13 07:15:06,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S1_riskcls_tiny_seed42,6210530,5.92 MB,6338790,6.05 MB,6,,2026-06-12 21:57:13,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S1_riskcls_tiny_seed43,6210530,5.92 MB,6338414,6.04 MB,6,,2026-06-12 21:59:43,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S1_riskcls_tiny_seed44,6210530,5.92 MB,6338671,6.05 MB,6,,2026-06-12 22:01:58,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S2_riskcls_small_seed42,44786308,42.71 MB,44917005,42.84 MB,6,,2026-06-12 22:05:11,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S2_riskcls_small_seed43,44786308,42.71 MB,44917445,42.84 MB,6,,2026-06-12 22:08:43,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S2_riskcls_small_seed44,44786308,42.71 MB,44917101,42.84 MB,6,,2026-06-12 22:10:20,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/small_seed42,44786372,42.71 MB,44958789,42.88 MB,4,,2026-06-12 22:36:33,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/small_seed43,44786372,42.71 MB,44957697,42.88 MB,4,,2026-06-12 22:36:48,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/small_seed44,44786372,42.71 MB,44958352,42.88 MB,4,,2026-06-12 22:40:56,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed42,6210658,5.92 MB,6382366,6.09 MB,4,,2026-06-12 22:25:59,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed43,6210658,5.92 MB,6382119,6.09 MB,4,,2026-06-12 22:29:38,0,1,False,best.pt
+,,,/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed44,6210658,5.92 MB,6382754,6.09 MB,4,,2026-06-12 22:33:30,0,1,False,best.pt
+,,,/home/tahiti/ACVR/hf_cache,0,0.00 B,3079498459,2.87 GB,20,,,0,0,False,
+,,,/home/tahiti/ACVR/hf_cache/transformers/.locks/models--Salesforce--blip-vqa-base,0,0.00 B,0,0.00 B,0,Salesforce/blip-vqa-base,,0,0,False,
+,,,/home/tahiti/ACVR/hf_cache/transformers/models--Salesforce--blip-vqa-base,0,0.00 B,3079498458,2.87 GB,19,Salesforce/blip-vqa-base,,0,0,False,
+,generation_config.json,,/home/tahiti/ACVR/hf_cache/transformers/models--Salesforce--blip-vqa-base/.no_exist/787b3d35d57e49572baabd22884b3d5a05acf072,0,0.00 B,0,0.00 B,4,Salesforce/blip-vqa-base,2026-06-13 06:44:06,1,0,False,
+BlipForQuestionAnswering,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,blip,/home/tahiti/ACVR/hf_cache/transformers/models--Salesforce--blip-vqa-base/snapshots/787b3d35d57e49572baabd22884b3d5a05acf072,1538806305,1.43 GB,1539749209,1.43 GB,7,Salesforce/blip-vqa-base,2026-06-12 22:31:57,4,1,False,model.safetensors
+,,,/home/tahiti/ACVR/mamba_acvr/include/igdgmm/GmmLib/CachePolicy,0,0.00 B,308227,301.00 KB,12,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/libswresample,0,0.00 B,25083,24.50 KB,3,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtLabsFolderListModel,0,0.00 B,15394,15.03 KB,9,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtLabsFolderListModel/6.11.1/QtLabsFolderListModel,0,0.00 B,12226,11.94 KB,4,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtLabsQmlModels,0,0.00 B,21207,20.71 KB,12,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtLabsQmlModels/6.11.1/QtLabsQmlModels,0,0.00 B,18255,17.83 KB,7,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtQmlModels,0,0.00 B,200425,195.73 KB,45,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtQmlModels/6.11.1/QtQmlModels,0,0.00 B,196888,192.27 KB,38,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtQmlXmlListModel,0,0.00 B,9897,9.67 KB,7,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/include/qt6/QtQmlXmlListModel/6.11.1/QtQmlXmlListModel,0,0.00 B,6821,6.66 KB,2,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6LabsFolderListModel,0,0.00 B,29399,28.71 KB,10,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6LabsFolderListModelPrivate,0,0.00 B,18993,18.55 KB,9,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6LabsQmlModels,0,0.00 B,28389,27.72 KB,10,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6LabsQmlModelsPrivate,0,0.00 B,18531,18.10 KB,9,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6QmlModels,0,0.00 B,28810,28.13 KB,10,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6QmlModelsPrivate,0,0.00 B,18361,17.93 KB,9,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6QmlXmlListModel,0,0.00 B,29570,28.88 KB,10,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/cmake/Qt6QmlXmlListModelPrivate,0,0.00 B,18756,18.32 KB,9,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages,151,151.00 B,780163459,744.02 MB,2500,,2026-03-09 19:47:46,0,1,True,distutils-precedence.pth
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/cv2/samples,0,0.00 B,324,324.00 B,1,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/huggingface_hub,0,0.00 B,2212054,2.11 MB,164,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/huggingface_hub-0.36.2.dist-info,0,0.00 B,55730,54.42 KB,7,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/sentencepiece/package_data,974070,951.24 KB,974070,951.24 KB,4,,2026-06-12 22:31:21,0,4,False,nmt_nfkc.bin; nfkc.bin; nfkc_cf.bin; nmt_nfkc_cf.bin
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/statsmodels,0,0.00 B,22750579,21.70 MB,980,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/statsmodels-0.14.6.dist-info,0,0.00 B,230908,225.50 KB,8,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/statsmodels/miscmodels,0,0.00 B,109986,107.41 KB,13,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/tokenizers/models,0,0.00 B,17108,16.71 KB,2,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/torchvision/models,0,0.00 B,1024679,1000.66 KB,61,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/transformers/models,0,0.00 B,35800645,34.14 MB,1499,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/python3.10/site-packages/ultralytics/models,0,0.00 B,514833,502.77 KB,57,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/qt6/qml/QtQml/Models,0,0.00 B,104273,101.83 KB,3,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/lib/qt6/qml/QtQml/XmlListModel,0,0.00 B,28696,28.02 KB,3,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples,0,0.00 B,675363,659.53 KB,82,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples/checkpoint_kernels,0,0.00 B,8062,7.87 KB,2,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples/event_sampling,0,0.00 B,11956,11.68 KB,2,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples/pc_sampling,0,0.00 B,6295,6.15 KB,2,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples/pc_sampling_continuous,0,0.00 B,56919,55.58 KB,4,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples/pc_sampling_start_stop,0,0.00 B,19338,18.88 KB,2,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/samples/pc_sampling_utility,0,0.00 B,30201,29.49 KB,4,,,0,0,False,
+,,,/home/tahiti/ACVR/mamba_acvr/var/cache,0,0.00 B,0,0.00 B,1,,,0,0,False,
+,,,/home/tahiti/ARTeccv/hf_cache,0,0.00 B,5345,5.22 KB,3,,,0,0,False,
+,,,/home/tahiti/ARTeccv/hf_cache/models--Qwen--Qwen2.5-VL-3B-Instruct,0,0.00 B,40,40.00 B,1,Qwen/Qwen2.5-VL-3B-Instruct,,0,0,False,
+,,,/home/tahiti/ARTeccv/hf_cache/models--llava-hf--llava-onevision-qwen2-0.5b-ov-hf,0,0.00 B,40,40.00 B,1,llava-hf/llava-onevision-qwen2-0.5b-ov-hf,,0,0,False,
+,,,/home/tahiti/ARTeccv/models,0,0.00 B,9320074847,8.68 GB,66,,,0,0,False,
+LlavaOnevisionForConditionalGeneration,preprocessor_config.json; generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,llava_onevision,/home/tahiti/ARTeccv/models/llava_onevision_qwen2_0_5b_ov_hf,1787452296,1.66 GB,1799153584,1.68 GB,36,,2026-06-11 21:32:32,5,1,False,model.safetensors
+,,,/home/tahiti/ARTeccv/models/llava_onevision_qwen2_0_5b_ov_hf/.cache,0,0.00 B,1929,1.88 KB,19,,,0,0,False,
+,,,/home/tahiti/ARTeccv/models/llava_onevision_qwen2_0_5b_ov_hf/.cache/huggingface,0,0.00 B,1929,1.88 KB,19,,,0,0,False,
+,preprocessor_config.json,,/home/tahiti/ARTeccv/models/llava_onevision_qwen2_0_5b_ov_hf/video_processor,428,428.00 B,428,428.00 B,1,,2026-06-11 21:31:30,1,0,False,
+Qwen2_5_VLForConditionalGeneration,preprocessor_config.json; generation_config.json; config.json; tokenizer_config.json,qwen2_5_vl,/home/tahiti/ARTeccv/models/qwen2_5_vl_3b_instruct,7509345617,6.99 GB,7520921263,7.00 GB,30,,2026-06-11 21:31:24,4,2,False,model-00002-of-00002.safetensors; model-00001-of-00002.safetensors
+,,,/home/tahiti/ARTeccv/models/qwen2_5_vl_3b_instruct/.cache,0,0.00 B,1649,1.61 KB,16,,,0,0,False,
+,,,/home/tahiti/ARTeccv/models/qwen2_5_vl_3b_instruct/.cache/huggingface,0,0.00 B,1649,1.61 KB,16,,,0,0,False,
+,,,/home/tahiti/DFF/.hf_cache,0,0.00 B,5305,5.18 KB,2,,,0,0,False,
+,,,/home/tahiti/DFF/DF40_repo/DeepfakeBench_DF40/training/pretrained,0,0.00 B,241,241.00 B,1,,,0,0,False,
+,,,/home/tahiti/DFF/DF40_repo/EFS_finetune_code/diffusion_based,5262128,5.02 MB,5526220,5.27 MB,19,,2026-06-15 16:41:55,0,1,False,pytorch_lora_weights.safetensors
+,,,/home/tahiti/DFF/REPORTS/dff_audit_20260615_171901/preview_cache,0,0.00 B,4678182,4.46 MB,20,,,0,0,False,
+,,,/home/tahiti/DFF/WildDeepfake_HF_test/.cache,0,0.00 B,19767,19.30 KB,159,,,0,0,False,
+,,,/home/tahiti/DFF/WildDeepfake_HF_test/.cache/huggingface,0,0.00 B,19767,19.30 KB,159,,,0,0,False,
+,,,/home/tahiti/DIMA/.ipynb_checkpoints,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,,,/home/tahiti/DataGenaration/.ipynb_checkpoints,0,0.00 B,82165,80.24 KB,4,,,0,0,False,
+,,,/home/tahiti/ECCV_DATASETS/.ipynb_checkpoints,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,,,/home/tahiti/Forensics/.ipynb_checkpoints,0,0.00 B,72,72.00 B,1,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages,151,151.00 B,579627402,552.78 MB,2500,,2026-06-14 13:38:31,0,1,True,distutils-precedence.pth
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/huggingface_hub,0,0.00 B,2709215,2.58 MB,182,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/huggingface_hub-1.19.0.dist-info,0,0.00 B,57603,56.25 KB,8,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/kaggle/models,0,0.00 B,13078,12.77 KB,3,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/kagglesdk/models,0,0.00 B,195393,190.81 KB,12,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/propcache,0,0.00 B,163718,159.88 KB,7,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/propcache-0.5.2.dist-info,0,0.00 B,30046,29.34 KB,7,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/sklearn/linear_model,0,0.00 B,2294057,2.19 MB,48,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/sklearn/model_selection,0,0.00 B,758713,740.93 KB,15,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/text_unidecode,311077,303.79 KB,311561,304.26 KB,2,,2026-06-14 07:29:45,0,1,False,data.bin
+,metadata.json,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/text_unidecode-1.3.dist-info,1299,1.27 KB,12521,12.23 KB,8,,2026-06-14 07:29:45,1,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/timm/models,0,0.00 B,3444706,3.29 MB,115,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/tokenizers/models,0,0.00 B,19693,19.23 KB,2,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/torchaudio/models,0,0.00 B,397546,388.23 KB,24,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/torchvision/models,0,0.00 B,1026291,1002.24 KB,61,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/transformers/models,0,0.00 B,38484810,36.70 MB,2196,,,0,0,False,
+,metadata.json,,/home/tahiti/Forensics/.venv/lib/python3.12/site-packages/webencodings-0.5.1.dist-info,1092,1.07 KB,5617,5.49 KB,7,,2026-06-14 07:29:45,1,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages,151,151.00 B,582694958,555.70 MB,2500,,2026-06-14 14:50:16,0,1,True,distutils-precedence.pth
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/huggingface_hub,0,0.00 B,2709215,2.58 MB,182,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/huggingface_hub-1.19.0.dist-info,0,0.00 B,57603,56.25 KB,8,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/sklearn/linear_model,0,0.00 B,2648386,2.53 MB,49,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/sklearn/model_selection,0,0.00 B,715115,698.35 KB,15,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/timm/models,0,0.00 B,3444706,3.29 MB,115,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/tokenizers/models,0,0.00 B,19693,19.23 KB,2,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/torchaudio/models,0,0.00 B,397546,388.23 KB,24,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/torchvision/models,0,0.00 B,1026291,1002.24 KB,61,,,0,0,False,
+,,,/home/tahiti/Forensics/.venv_forensics/lib/python3.10/site-packages/transformers/models,0,0.00 B,38484810,36.70 MB,2196,,,0,0,False,
+,,,/home/tahiti/Forensics/models,0,0.00 B,2973053450,2.77 GB,102,,,0,0,False,
+CLIPModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,clip,/home/tahiti/Forensics/models/clip_vit_base_patch32,1210803594,1.13 GB,1819547727,1.69 GB,26,,2026-06-14 13:39:43,4,2,False,pytorch_model.bin; tf_model.h5
+,,,/home/tahiti/Forensics/models/clip_vit_base_patch32/.cache,0,0.00 B,1472,1.44 KB,14,,,0,0,False,
+,,,/home/tahiti/Forensics/models/clip_vit_base_patch32/.cache/huggingface,0,0.00 B,1472,1.44 KB,14,,,0,0,False,
+Dinov2Model,preprocessor_config.json; config.json,dinov2,/home/tahiti/Forensics/models/dinov2_small,176548040,168.37 MB,176553436,168.37 MB,14,,2026-06-14 13:39:55,2,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/Forensics/models/dinov2_small/.cache,0,0.00 B,844,844.00 B,8,,,0,0,False,
+,,,/home/tahiti/Forensics/models/dinov2_small/.cache/huggingface,0,0.00 B,844,844.00 B,8,,,0,0,False,
+BertModel,config.json; tokenizer_config.json; special_tokens_map.json,bert,/home/tahiti/Forensics/models/minilm_l6_v2,272764091,260.13 MB,976952287,931.69 MB,62,,2026-06-14 13:40:22,3,3,False,model.safetensors; pytorch_model.bin; tf_model.h5
+,,,/home/tahiti/Forensics/models/minilm_l6_v2/.cache,0,0.00 B,3571,3.49 KB,32,,,0,0,False,
+,,,/home/tahiti/Forensics/models/minilm_l6_v2/.cache/huggingface,0,0.00 B,3571,3.49 KB,32,,,0,0,False,
+,config.json,,/home/tahiti/Forensics/models/minilm_l6_v2/1_Pooling,190,190.00 B,190,190.00 B,1,,2026-06-14 13:39:56,1,0,False,
+,,,/home/tahiti/Forensics/models/minilm_l6_v2/onnx,498755902,475.65 MB,498755902,475.65 MB,9,,2026-06-14 13:40:18,0,9,False,model_O3.onnx; model_qint8_avx512.onnx; model_qint8_arm64.onnx; model_O1.onnx; model_quint8_avx2.onnx; model_qint8_avx512_vnni.onnx; model_O4.onnx; model_O2.onnx; model.onnx
+,,,/home/tahiti/Forensics/models/minilm_l6_v2/openvino,113199408,107.96 MB,113778729,108.51 MB,4,,2026-06-14 13:40:19,0,2,False,openvino_model_qint8_quantized.bin; openvino_model.bin
+,,,/home/tahiti/Forensics/raw/MOCHEG_M3IT_light/.cache,0,0.00 B,192,192.00 B,2,,,0,0,False,
+,,,/home/tahiti/Forensics/raw/MOCHEG_M3IT_light/.cache/huggingface,0,0.00 B,192,192.00 B,2,,,0,0,False,
+,,,/home/tahiti/Forensics/raw/MOCHEG_hf/.cache,0,0.00 B,394,394.00 B,4,,,0,0,False,
+,,,/home/tahiti/Forensics/raw/MOCHEG_hf/.cache/huggingface,0,0.00 B,394,394.00 B,4,,,0,0,False,
+,,,/home/tahiti/Forensics/repos/AVeriTeC/models,0,0.00 B,20026,19.56 KB,4,,,0,0,False,
+,,,/home/tahiti/GreenToken/.ipynb_checkpoints,0,0.00 B,102834,100.42 KB,1,,,0,0,False,
+,,,/home/tahiti/GreenToken/models,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,,,/home/tahiti/HyperTree/.ipynb_checkpoints,0,0.00 B,42110722,40.16 MB,1,,,0,0,False,
+,,,/home/tahiti/HyperTree/__pycache__,0,0.00 B,231839,226.41 KB,3,,,0,0,False,
+,,,/home/tahiti/HyperTree/models,0,0.00 B,2237514877,2.08 GB,42,,,0,0,False,
+CLIPModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,clip,/home/tahiti/HyperTree/models/hf/clip-vit-base-patch32,605252554,577.21 MB,608873244,580.67 MB,21,,2026-06-14 10:36:54,4,1,False,pytorch_model.bin
+,,,/home/tahiti/HyperTree/models/hf/clip-vit-base-patch32/.cache,0,0.00 B,1032,1.01 KB,11,,,0,0,False,
+,,,/home/tahiti/HyperTree/models/hf/clip-vit-base-patch32/.cache/huggingface,0,0.00 B,1032,1.01 KB,11,,,0,0,False,
+SiglipModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,siglip,/home/tahiti/HyperTree/models/hf/siglip-base-patch16-224,1625437229,1.51 GB,1628641633,1.52 GB,21,,2026-06-14 10:37:18,4,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/HyperTree/models/hf/siglip-base-patch16-224/.cache,0,0.00 B,1082,1.06 KB,11,,,0,0,False,
+,,,/home/tahiti/HyperTree/models/hf/siglip-base-patch16-224/.cache/huggingface,0,0.00 B,1082,1.06 KB,11,,,0,0,False,
+,,,/home/tahiti/IconoBench/hf_cache,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,,,/home/tahiti/IconoBench/models,0,0.00 B,1628641632,1.52 GB,21,,,0,0,False,
+SiglipModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,siglip,/home/tahiti/IconoBench/models/siglip_base_patch16_224,1625437229,1.51 GB,1628641632,1.52 GB,21,,2026-06-15 19:41:27,4,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/IconoBench/models/siglip_base_patch16_224/.cache,0,0.00 B,1081,1.06 KB,11,,,0,0,False,
+,,,/home/tahiti/IconoBench/models/siglip_base_patch16_224/.cache/huggingface,0,0.00 B,1081,1.06 KB,11,,,0,0,False,
+,,,/home/tahiti/LLM/.ipynb_checkpoints,0,0.00 B,35694,34.86 KB,2,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/.ipynb_checkpoints,0,0.00 B,76520,74.73 KB,2,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_EXPERIMENTS/marineov_clip_v001,0,0.00 B,275773,269.31 KB,5,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_EXPERIMENTS/marineov_clip_v002,0,0.00 B,275736,269.27 KB,5,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS,0,0.00 B,14966807865,13.94 GB,150,,,0,0,False,
+CLIPModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,clip,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_base,1210803594,1.13 GB,1819547729,1.69 GB,26,,2026-06-11 08:34:12,4,2,False,pytorch_model.bin; tf_model.h5
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_base/.cache,0,0.00 B,1474,1.44 KB,14,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_base/.cache/huggingface,0,0.00 B,1474,1.44 KB,14,,,0,0,False,
+CLIPModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,clip,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_large,5132332484,4.78 GB,6846539382,6.38 GB,28,,2026-06-11 08:36:37,4,3,False,model.safetensors; pytorch_model.bin; tf_model.h5
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_large/.cache,0,0.00 B,1598,1.56 KB,15,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/clip_vit_large/.cache/huggingface,0,0.00 B,1598,1.56 KB,15,,,0,0,False,
+GroundingDinoForObjectDetection,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,grounding-dino,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_base,1869406433,1.74 GB,1870354683,1.74 GB,22,,2026-06-11 08:31:42,4,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_base/.cache,0,0.00 B,1247,1.22 KB,12,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_base/.cache/huggingface,0,0.00 B,1247,1.22 KB,12,,,0,0,False,
+GroundingDinoForObjectDetection,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,grounding-dino,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_tiny,1381277161,1.29 GB,1382225591,1.29 GB,24,,2026-06-11 08:30:49,4,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_tiny/.cache,0,0.00 B,1345,1.31 KB,13,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/grounding_dino_tiny/.cache/huggingface,0,0.00 B,1345,1.31 KB,13,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache,0,0.00 B,240,240.00 B,6,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache/models--IDEA-Research--grounding-dino-base,0,0.00 B,40,40.00 B,1,IDEA-Research/grounding-dino-base,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache/models--IDEA-Research--grounding-dino-tiny,0,0.00 B,40,40.00 B,1,IDEA-Research/grounding-dino-tiny,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache/models--google--owlvit-base-patch32,0,0.00 B,40,40.00 B,1,google/owlvit-base-patch32,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache/models--google--owlvit-large-patch14,0,0.00 B,40,40.00 B,1,google/owlvit-large-patch14,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache/models--openai--clip-vit-base-patch32,0,0.00 B,40,40.00 B,1,openai/clip-vit-base-patch32,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/hf_cache/models--openai--clip-vit-large-patch14,0,0.00 B,40,40.00 B,1,openai/clip-vit-large-patch14,,0,0,False,
+OwlViTForObjectDetection,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,owlvit,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_base,1226039142,1.14 GB,1227631344,1.14 GB,22,,2026-06-11 08:32:31,4,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_base/.cache,0,0.00 B,1248,1.22 KB,12,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_base/.cache/huggingface,0,0.00 B,1248,1.22 KB,12,,,0,0,False,
+OwlViTForObjectDetection,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,owlvit,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_large,1735760645,1.62 GB,1737352672,1.62 GB,20,,2026-06-11 08:33:26,4,1,False,pytorch_model.bin
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_large/.cache,0,0.00 B,1125,1.10 KB,11,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/owlvit_large/.cache/huggingface,0,0.00 B,1125,1.10 KB,11,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/MARINE_MODELS/yolo_world,83156224,79.30 MB,83156224,79.30 MB,2,,2024-09-29 21:03:46,0,2,False,yolov8m-worldv2.pt; yolov8s-worldv2.pt
+,,,/home/tahiti/MARINE_DATASETS/weights,0,0.00 B,353976522,337.58 MB,1,,,0,0,False,
+,,,/home/tahiti/MARINE_DATASETS/weights/clip,353976522,337.58 MB,353976522,337.58 MB,1,,2026-06-11 18:29:28,0,1,False,ViT-B-32.pt
+,,,/home/tahiti/Malashin_Projects/.ipynb_checkpoints,0,0.00 B,248676,242.85 KB,7,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache,0,0.00 B,755635067,720.63 MB,40,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache/.locks/models--distilbert-base-uncased,0,0.00 B,0,0.00 B,0,distilbert-base-uncased,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache/.locks/models--google--electra-small-discriminator,0,0.00 B,0,0.00 B,0,google/electra-small-discriminator,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache/.locks/models--prajjwal1--bert-mini,0,0.00 B,0,0.00 B,0,prajjwal1/bert-mini,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache/.locks/models--prajjwal1--bert-tiny,0,0.00 B,0,0.00 B,0,prajjwal1/bert-tiny,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache/models--distilbert-base-uncased,0,0.00 B,537305778,512.41 MB,14,distilbert-base-uncased,,0,0,False,
+,special_tokens_map.json,,/home/tahiti/Malashin_Projects/hf_cache/models--distilbert-base-uncased/.no_exist/12040accade4e8a0f71eabdb258fecc2e7e948be,0,0.00 B,0,0.00 B,3,distilbert-base-uncased,2026-05-25 12:44:24,1,0,False,
+DistilBertForMaskedLM,config.json; tokenizer_config.json,distilbert,/home/tahiti/Malashin_Projects/hf_cache/models--distilbert-base-uncased/snapshots/12040accade4e8a0f71eabdb258fecc2e7e948be,267955299,255.54 MB,268652869,256.21 MB,5,distilbert-base-uncased,2026-05-25 12:44:31,2,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_cache/models--google--electra-small-discriminator,0,0.00 B,218327876,208.21 MB,19,google/electra-small-discriminator,,0,0,False,
+,special_tokens_map.json,,/home/tahiti/Malashin_Projects/hf_cache/models--google--electra-small-discriminator/.no_exist/fa8239aadc095e9164941d05878b98afe9b953c3,0,0.00 B,0,0.00 B,5,google/electra-small-discriminator,2026-05-25 12:44:35,1,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_cache/models--google--electra-small-discriminator/snapshots/7964615d0e87d3862556bbac0a8f531a3e9f694f,54220252,51.71 MB,54220252,51.71 MB,1,google/electra-small-discriminator,2026-05-25 12:44:42,0,1,False,model.safetensors
+ElectraForPreTraining,config.json; tokenizer_config.json,electra,/home/tahiti/Malashin_Projects/hf_cache/models--google--electra-small-discriminator/snapshots/fa8239aadc095e9164941d05878b98afe9b953c3,54246076,51.73 MB,54943646,52.40 MB,5,google/electra-small-discriminator,2026-05-25 12:44:39,2,1,False,pytorch_model.bin
+,,,/home/tahiti/Malashin_Projects/hf_cache/models--prajjwal1--bert-mini,0,0.00 B,612,612.00 B,3,prajjwal1/bert-mini,,0,0,False,
+,config.json,,/home/tahiti/Malashin_Projects/hf_cache/models--prajjwal1--bert-mini/snapshots/5e123abc2480f0c4b4cac186d3b3f09299c258fc,286,286.00 B,286,286.00 B,1,prajjwal1/bert-mini,2026-05-25 12:44:33,1,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache/models--prajjwal1--bert-tiny,0,0.00 B,610,610.00 B,3,prajjwal1/bert-tiny,,0,0,False,
+,config.json,,/home/tahiti/Malashin_Projects/hf_cache/models--prajjwal1--bert-tiny/snapshots/6f75de8b60a9f8a2fdf7b69cbd86d9e64bcb3837,285,285.00 B,285,285.00 B,1,prajjwal1/bert-tiny,2026-05-25 12:44:33,1,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm,0,0.00 B,4871339249,4.54 GB,79,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/.locks/models--EleutherAI--gpt-neo-125M,0,0.00 B,0,0.00 B,0,EleutherAI/gpt-neo-125M,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/.locks/models--Qwen--Qwen2.5-0.5B-Instruct,0,0.00 B,0,0.00 B,0,Qwen/Qwen2.5-0.5B-Instruct,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/.locks/models--distilgpt2,0,0.00 B,0,0.00 B,0,distilgpt2,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/.locks/models--gpt2,0,0.00 B,0,0.00 B,0,gpt2,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--EleutherAI--gpt-neo-125M,0,0.00 B,1058888122,1009.83 MB,20,EleutherAI/gpt-neo-125M,,0,0,False,
+,adapter_config.json,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--EleutherAI--gpt-neo-125M/.no_exist/21def0189f5705e2521767faed922f1f15e7d7db,0,0.00 B,0,0.00 B,3,EleutherAI/gpt-neo-125M,2026-05-28 19:44:48,1,0,False,
+GPTNeoForCausalLM,generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,gpt_neo,/home/tahiti/Malashin_Projects/hf_cache_llm/models--EleutherAI--gpt-neo-125M/snapshots/21def0189f5705e2521767faed922f1f15e7d7db,525981402,501.61 MB,529444041,504.92 MB,8,EleutherAI/gpt-neo-125M,2026-05-28 19:44:59,4,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--Qwen--Qwen2.5-0.5B-Instruct,0,0.00 B,1999172734,1.86 GB,20,Qwen/Qwen2.5-0.5B-Instruct,,0,0,False,
+,special_tokens_map.json; adapter_config.json,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--Qwen--Qwen2.5-0.5B-Instruct/.no_exist/7ae557604adf67be50417f59c2c2f167def9a775,0,0.00 B,0,0.00 B,5,Qwen/Qwen2.5-0.5B-Instruct,2026-05-28 19:45:04,2,0,False,
+Qwen2ForCausalLM,generation_config.json; config.json; tokenizer_config.json,qwen2,/home/tahiti/Malashin_Projects/hf_cache_llm/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775,988106030,942.33 MB,999586347,953.28 MB,7,Qwen/Qwen2.5-0.5B-Instruct,2026-05-28 19:45:55,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--distilgpt2,0,0.00 B,711358440,678.40 MB,19,distilgpt2,,0,0,False,
+,special_tokens_map.json; adapter_config.json,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--distilgpt2/.no_exist/2290a62682d06624634c1f46a6ad5be0f47f38aa,0,0.00 B,0,0.00 B,4,distilgpt2,2026-05-28 19:43:51,2,0,False,
+GPT2LMHeadModel,generation_config.json; config.json; tokenizer_config.json,gpt2,/home/tahiti/Malashin_Projects/hf_cache_llm/models--distilgpt2/snapshots/2290a62682d06624634c1f46a6ad5be0f47f38aa,352825325,336.48 MB,355679200,339.20 MB,7,distilgpt2,2026-05-28 19:44:06,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--gpt2,0,0.00 B,1101919762,1.03 GB,19,gpt2,,0,0,False,
+,special_tokens_map.json; adapter_config.json,,/home/tahiti/Malashin_Projects/hf_cache_llm/models--gpt2/.no_exist/607a30d783dfa663caf39e06633721c8d4cfcd7e,0,0.00 B,0,0.00 B,4,gpt2,2026-05-28 19:44:13,2,0,False,
+GPT2LMHeadModel,generation_config.json; config.json; tokenizer_config.json,gpt2,/home/tahiti/Malashin_Projects/hf_cache_llm/models--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e,548105986,522.71 MB,550959861,525.44 MB,7,gpt2,2026-05-28 19:44:41,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_llm_models,0,0.00 B,1673343602,1.56 GB,25,,,0,0,False,
+GPT2LMHeadModel,generation_config.json; config.json; tokenizer_config.json,gpt2,/home/tahiti/Malashin_Projects/hf_llm_models/distilgpt2,163834213,156.24 MB,167392055,159.64 MB,6,,2026-05-28 19:44:06,3,1,False,model.safetensors
+GPT2LMHeadModel,generation_config.json; config.json; tokenizer_config.json,gpt2,/home/tahiti/Malashin_Projects/hf_llm_models/gpt2,248895916,237.37 MB,252453724,240.76 MB,6,,2026-05-28 19:44:42,3,1,False,model.safetensors
+GPTNeoForCausalLM,generation_config.json; config.json; tokenizer_config.json,gpt_neo,/home/tahiti/Malashin_Projects/hf_llm_models/gpt_neo_125m,250415656,238.81 MB,253973499,242.21 MB,6,,2026-05-28 19:45:00,3,1,False,model.safetensors
+Qwen2ForCausalLM,generation_config.json; config.json; tokenizer_config.json,qwen2,/home/tahiti/Malashin_Projects/hf_llm_models/qwen2p5_0p5b_instruct,988099753,942.33 MB,999524324,953.22 MB,7,,2026-05-28 19:45:57,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models,0,0.00 B,42932895612,39.98 GB,268,,,0,0,False,
+BertModel,config.json; tokenizer_config.json,bert,/home/tahiti/Malashin_Projects/hf_models/bert_mini,44691095,42.62 MB,45402641,43.30 MB,5,,2026-05-25 13:15:32,2,1,False,model.safetensors
+BertModel,config.json; tokenizer_config.json,bert,/home/tahiti/Malashin_Projects/hf_models/bert_tiny,17548982,16.74 MB,18260528,17.41 MB,5,,2026-05-25 13:15:26,2,1,False,model.safetensors
+DistilBertModel,config.json; tokenizer_config.json,distilbert,/home/tahiti/Malashin_Projects/hf_models/distilbert_base_uncased,265463531,253.17 MB,266175094,253.84 MB,5,,2026-05-25 13:15:22,2,1,False,model.safetensors
+ElectraModel,config.json; tokenizer_config.json,electra,/home/tahiti/Malashin_Projects/hf_models/electra_small_discriminator,53955233,51.46 MB,54666822,52.13 MB,5,,2026-05-25 13:15:39,2,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/gemma2_2b/.cache,0,0.00 B,192,192.00 B,2,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/gemma2_2b/.cache/huggingface,0,0.00 B,192,192.00 B,2,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/gemma3_1b_it/.cache,0,0.00 B,192,192.00 B,2,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/gemma3_1b_it/.cache/huggingface,0,0.00 B,192,192.00 B,2,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/llama3p2_1b/.cache,0,0.00 B,293,293.00 B,3,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/llama3p2_1b/.cache/huggingface,0,0.00 B,293,293.00 B,3,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/llama3p2_3b/.cache,0,0.00 B,293,293.00 B,3,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/llama3p2_3b/.cache/huggingface,0,0.00 B,293,293.00 B,3,,,0,0,False,
+OPTForCausalLM,generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,opt,/home/tahiti/Malashin_Projects/hf_models/opt_1p3b,5263566781,4.90 GB,7896474180,7.35 GB,26,,2026-05-29 09:22:10,4,2,False,pytorch_model.bin; tf_model.h5
+,,,/home/tahiti/Malashin_Projects/hf_models/opt_1p3b/.cache,0,0.00 B,1474,1.44 KB,14,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/opt_1p3b/.cache/huggingface,0,0.00 B,1474,1.44 KB,14,,,0,0,False,
+OPTForCausalLM,generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,opt,/home/tahiti/Malashin_Projects/hf_models/opt_350m,1325318404,1.23 GB,1989102442,1.85 GB,26,,2026-05-29 09:19:53,4,2,False,pytorch_model.bin; tf_model.h5
+,,,/home/tahiti/Malashin_Projects/hf_models/opt_350m/.cache,0,0.00 B,1470,1.44 KB,14,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/opt_350m/.cache/huggingface,0,0.00 B,1470,1.44 KB,14,,,0,0,False,
+Phi3ForCausalLM,generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,phi3,/home/tahiti/Malashin_Projects/hf_models/phi3p5_mini_instruct,7642190175,7.12 GB,7644643612,7.12 GB,28,,2026-05-29 09:01:39,4,2,False,model-00002-of-00002.safetensors; model-00001-of-00002.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/phi3p5_mini_instruct/.cache,0,0.00 B,1571,1.53 KB,15,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/phi3p5_mini_instruct/.cache/huggingface,0,0.00 B,1571,1.53 KB,15,,,0,0,False,
+GPTNeoXForCausalLM,config.json; tokenizer_config.json; special_tokens_map.json,gpt_neox,/home/tahiti/Malashin_Projects/hf_models/pythia_1b,4181454557,3.89 GB,4183584357,3.90 GB,18,,2026-05-29 09:19:18,3,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/Malashin_Projects/hf_models/pythia_1b/.cache,0,0.00 B,1045,1.02 KB,10,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/pythia_1b/.cache/huggingface,0,0.00 B,1045,1.02 KB,10,,,0,0,False,
+GPTNeoXForCausalLM,config.json; tokenizer_config.json; special_tokens_map.json,gpt_neox,/home/tahiti/Malashin_Projects/hf_models/pythia_410m,1822823910,1.70 GB,1824953735,1.70 GB,18,,2026-05-29 09:18:10,3,2,False,model.safetensors; pytorch_model.bin
+,,,/home/tahiti/Malashin_Projects/hf_models/pythia_410m/.cache,0,0.00 B,1045,1.02 KB,10,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/pythia_410m/.cache/huggingface,0,0.00 B,1045,1.02 KB,10,,,0,0,False,
+Qwen2ForCausalLM,generation_config.json; config.json; tokenizer_config.json,qwen2,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_0p5b_instruct,988106030,942.33 MB,999605351,953.30 MB,22,,2026-05-29 09:16:36,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_0p5b_instruct/.cache,0,0.00 B,1225,1.20 KB,12,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_0p5b_instruct/.cache/huggingface,0,0.00 B,1225,1.20 KB,12,,,0,0,False,
+Qwen2ForCausalLM,generation_config.json; config.json; tokenizer_config.json,qwen2,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_1p5b,3087475194,2.88 GB,3098956433,2.89 GB,16,,2026-05-29 08:53:33,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_1p5b/.cache,0,0.00 B,922,922.00 B,9,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_1p5b/.cache/huggingface,0,0.00 B,922,922.00 B,9,,,0,0,False,
+Qwen2ForCausalLM,generation_config.json; config.json; tokenizer_config.json,qwen2,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_1p5b_instruct,3087475351,2.88 GB,3098974667,2.89 GB,22,,2026-05-29 09:17:22,3,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_1p5b_instruct/.cache,0,0.00 B,1220,1.19 KB,12,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_1p5b_instruct/.cache/huggingface,0,0.00 B,1220,1.19 KB,12,,,0,0,False,
+Qwen2ForCausalLM,generation_config.json; config.json; tokenizer_config.json,qwen2,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_3b,6171935041,5.75 GB,6183452085,5.76 GB,20,,2026-05-29 08:56:12,3,2,False,model-00002-of-00002.safetensors; model-00001-of-00002.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_3b/.cache,0,0.00 B,1146,1.12 KB,11,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/qwen2p5_3b/.cache/huggingface,0,0.00 B,1146,1.12 KB,11,,,0,0,False,
+LlamaForCausalLM,generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,llama,/home/tahiti/Malashin_Projects/hf_models/smollm2_1p7b,3422783187,3.19 GB,3426155816,3.19 GB,18,,2026-05-29 08:58:05,4,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/smollm2_1p7b/.cache,0,0.00 B,1020,1020.00 B,10,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/smollm2_1p7b/.cache/huggingface,0,0.00 B,1020,1020.00 B,10,,,0,0,False,
+LlamaForCausalLM,generation_config.json; config.json; tokenizer_config.json; special_tokens_map.json,llama,/home/tahiti/Malashin_Projects/hf_models/tinyllama_1p1b_chat,2200122436,2.05 GB,2202471455,2.05 GB,22,,2026-05-29 09:16:18,4,1,False,model.safetensors
+,,,/home/tahiti/Malashin_Projects/hf_models/tinyllama_1p1b_chat/.cache,0,0.00 B,1248,1.22 KB,12,,,0,0,False,
+,,,/home/tahiti/Malashin_Projects/hf_models/tinyllama_1p1b_chat/.cache/huggingface,0,0.00 B,1248,1.22 KB,12,,,0,0,False,
+,,,/home/tahiti/PolarShift/.ipynb_checkpoints,0,0.00 B,2617044,2.50 MB,2,,,0,0,False,
+,,,/home/tahiti/SafeObjWorld/.ipynb_checkpoints,0,0.00 B,144,144.00 B,2,,,0,0,False,
+,,,/home/tahiti/TrustGraph-Forensics_GIT/.ipynb_checkpoints,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,,,/home/tahiti/UME2026/.ipynb_checkpoints,0,0.00 B,8098158,7.72 MB,4,,,0,0,False,
+,,,/home/tahiti/UME2026/models,0,0.00 B,14916715385,13.89 GB,76,,,0,0,False,
+,,,/home/tahiti/UME2026/models/clip,0,0.00 B,608801848,580.60 MB,5,,,0,0,False,
+CLIPModel,config.json; tokenizer_config.json,clip,/home/tahiti/UME2026/models/clip/clip-vit-base-patch32,605159194,577.12 MB,608801848,580.60 MB,5,,2026-06-10 20:12:35,2,1,False,model.safetensors
+,,,/home/tahiti/UME2026/models/hf_cache,0,0.00 B,12171661396,11.34 GB,60,,,0,0,False,
+,,,/home/tahiti/UME2026/models/hf_cache/.locks/models--openai--clip-vit-base-patch32,0,0.00 B,0,0.00 B,0,openai/clip-vit-base-patch32,,0,0,False,
+,,,/home/tahiti/UME2026/models/hf_cache/.locks/models--stable-diffusion-v1-5--stable-diffusion-v1-5,0,0.00 B,0,0.00 B,0,stable-diffusion-v1-5/stable-diffusion-v1-5,,0,0,False,
+,,,/home/tahiti/UME2026/models/hf_cache/models--openai--clip-vit-base-patch32,0,0.00 B,2428043008,2.26 GB,28,openai/clip-vit-base-patch32,,0,0,False,
+,adapter_config.json,,/home/tahiti/UME2026/models/hf_cache/models--openai--clip-vit-base-patch32/.no_exist/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268,0,0.00 B,0,0.00 B,8,openai/clip-vit-base-patch32,2026-06-10 20:12:18,1,1,False,model.safetensors
+CLIPModel,preprocessor_config.json; config.json; tokenizer_config.json; special_tokens_map.json,clip,/home/tahiti/UME2026/models/hf_cache/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268,605252554,577.21 MB,608863580,580.66 MB,8,openai/clip-vit-base-patch32,2026-06-10 20:12:34,4,1,False,pytorch_model.bin
+,,,/home/tahiti/UME2026/models/hf_cache/models--openai--clip-vit-base-patch32/snapshots/c237dc49a33fc61debc9276459120b7eac67e7ef,605157884,577.12 MB,605157884,577.12 MB,1,openai/clip-vit-base-patch32,2026-06-10 20:12:43,0,1,False,model.safetensors
+,,,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5,0,0.00 B,8533331334,7.95 GB,27,stable-diffusion-v1-5/stable-diffusion-v1-5,,0,0,False,
+,model_index.json,,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14,541,541.00 B,4266665647,3.97 GB,13,stable-diffusion-v1-5/stable-diffusion-v1-5,2026-06-10 20:10:52,1,0,False,
+,preprocessor_config.json,,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/feature_extractor,342,342.00 B,342,342.00 B,1,stable-diffusion-v1-5/stable-diffusion-v1-5,2026-06-10 20:10:53,1,0,False,
+CLIPTextModel,config.json,clip_text_model,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/text_encoder,492266491,469.46 MB,492266491,469.46 MB,2,stable-diffusion-v1-5/stable-diffusion-v1-5,2026-06-10 20:11:45,1,1,False,model.safetensors
+,tokenizer_config.json; special_tokens_map.json,,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/tokenizer,1278,1.25 KB,1585859,1.51 MB,4,stable-diffusion-v1-5/stable-diffusion-v1-5,2026-06-10 20:10:53,2,0,False,
+,config.json,,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/unet,3438168283,3.20 GB,3438168283,3.20 GB,2,stable-diffusion-v1-5/stable-diffusion-v1-5,2026-06-10 20:12:04,1,1,False,diffusion_pytorch_model.safetensors
+,config.json,,/home/tahiti/UME2026/models/hf_cache/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/vae,334643823,319.14 MB,334643823,319.14 MB,2,stable-diffusion-v1-5/stable-diffusion-v1-5,2026-06-10 20:11:21,1,1,False,diffusion_pytorch_model.safetensors
+,,,/home/tahiti/UME2026/models/hf_cache/openclip,0,0.00 B,1210286863,1.13 GB,4,,,0,0,False,
+,,,/home/tahiti/UME2026/models/hf_cache/openclip/.locks/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K,0,0.00 B,0,0.00 B,0,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,,0,0,False,
+,,,/home/tahiti/UME2026/models/hf_cache/openclip/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K,0,0.00 B,1210286672,1.13 GB,3,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,,0,0,False,
+,,,/home/tahiti/UME2026/models/hf_cache/openclip/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K/snapshots/1a25a446712ba5ee05982a381eed697ef9b435cf,605143316,577.11 MB,605143316,577.11 MB,1,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,2026-06-10 20:12:50,0,1,False,open_clip_model.safetensors
+,,,/home/tahiti/UME2026/models/openclip,0,0.00 B,0,0.00 B,0,,,0,0,False,
+,model_index.json,,/home/tahiti/UME2026/models/sd15,648,648.00 B,2136252141,1.99 GB,11,,2026-06-10 20:12:16,1,0,False,
+,preprocessor_config.json,,/home/tahiti/UME2026/models/sd15/feature_extractor,466,466.00 B,466,466.00 B,1,,2026-06-10 20:12:16,1,0,False,
+CLIPTextModel,config.json,clip_text_model,/home/tahiti/UME2026/models/sd15/text_encoder,246144706,234.74 MB,246144706,234.74 MB,2,,2026-06-10 20:12:12,1,1,False,model.safetensors
+,tokenizer_config.json,,/home/tahiti/UME2026/models/sd15/tokenizer,350,350.00 B,3642423,3.47 MB,2,,2026-06-10 20:12:12,1,0,False,
+,config.json,,/home/tahiti/UME2026/models/sd15/unet,1719127251,1.60 GB,1719127251,1.60 GB,2,,2026-06-10 20:12:16,1,1,False,diffusion_pytorch_model.safetensors
+,config.json,,/home/tahiti/UME2026/models/sd15/vae,167336273,159.58 MB,167336273,159.58 MB,2,,2026-06-10 20:12:12,1,1,False,diffusion_pytorch_model.safetensors
+,,,/home/tahiti/shin/__pycache__,0,0.00 B,121790,118.94 KB,6,,,0,0,False,
+,,,/home/tahiti/uzi/.ipynb_checkpoints,0,0.00 B,72,72.00 B,1,,,0,0,False,
+,,,/home/tahiti/uzi/model_inventory,0,0.00 B,0,0.00 B,0,,,0,0,False,

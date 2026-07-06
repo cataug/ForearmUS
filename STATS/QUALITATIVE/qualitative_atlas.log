@@ -1,0 +1,18 @@
+====================================================================================
+UZI QUALITATIVE ATLAS
+time: 2026-07-06 08:28:16
+root: /home/tahiti/uzi
+run root: /home/tahiti/uzi/runs_FULL_SIDELOAD_SAFE
+run group: all7_series_main
+label mode: all7
+split: series
+====================================================================================
+
+====================================================================================
+DONE
+PDF atlas: /home/tahiti/uzi/STATS/QUALITATIVE/UZI_QUALITATIVE_ATLAS.pdf
+Pages: /home/tahiti/uzi/STATS/QUALITATIVE/pages
+Discovery: /home/tahiti/uzi/STATS/QUALITATIVE/tables/preview_discovery.csv
+Selected: /home/tahiti/uzi/STATS/QUALITATIVE/tables/selected_methods.csv
+Alignment: /home/tahiti/uzi/STATS/QUALITATIVE/tables/sample_alignment.csv
+====================================================================================
